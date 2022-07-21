@@ -1,0 +1,203 @@
+package fr.saofrance.saoutils.item;
+
+import fr.saofrance.saoutils.Main;
+import net.minecraft.item.Item;
+import net.minecraft.item.ItemGroup;
+import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.fml.RegistryObject;
+import net.minecraftforge.registries.DeferredRegister;
+import net.minecraftforge.registries.ForgeRegistries;
+
+public class ModItems {
+
+    public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, Main.MODID);
+
+    //logo
+    public static final RegistryObject<Item> SAO_LOGO = ITEMS.register("logo", () -> new Item(new Item.Properties()));
+
+
+    //Dust
+    public static final RegistryObject<Item> ADAMANTINE_DUST = ITEMS.register("adamantine_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> QUICKSILVER_DUST = ITEMS.register("quicksilver_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> RUBRACIUM_DUST = ITEMS.register("rubracium_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SANGUINITE_DUST = ITEMS.register("sanguinite_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SHADOW_IRON_DUST = ITEMS.register("shadow_iron_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SHADOW_STEEL_DUST = ITEMS.register("shadow_steel_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SILVER_DUST = ITEMS.register("silver_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> STEEL_DUST = ITEMS.register("steel_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> TARTARITE_DUST = ITEMS.register("tartarite_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> THERMITE_DUST = ITEMS.register("thermite_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> TIN_DUST = ITEMS.register("tin_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> VULCANITE_DUST = ITEMS.register("vulcanite_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> VYROXERES_DUST = ITEMS.register("vyroxeres_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ZINC_DUST = ITEMS.register("zinc_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> LUTETIUM_DUST = ITEMS.register("lutetium_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> MANGANESE_DUST = ITEMS.register("manganese_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> MEUTOITE_DUST = ITEMS.register("meutoite_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> MIDASIUM_DUST = ITEMS.register("midasium_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> MITHRIL_DUST = ITEMS.register("mithril_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ORICHALCUM_DUST = ITEMS.register("orichalcum_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> OSMIUM_DUST = ITEMS.register("osmium_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> OURECLASE_DUST = ITEMS.register("oureclase_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> PIXIE_DUST = ITEMS.register("pixie_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> PLATINUM_DUST = ITEMS.register("platinum_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> PROMETHEUM_DUST = ITEMS.register("prometheum_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DAMASCUS_STEEL_DUST = ITEMS.register("damascus_steel_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DEEP_IRON_DUST = ITEMS.register("deep_iron_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DESICHALKOS_DUST = ITEMS.register("desichalkos_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ELECTRUM_DUST = ITEMS.register("electrum_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ETHRERIUM_DUST = ITEMS.register("etherium_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> EXIMITE_DUST = ITEMS.register("eximite_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> GOLD_DUST = ITEMS.register("gold_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> HADEROTH_DUST = ITEMS.register("haderoth_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> HEPATIZON_DUST = ITEMS.register("hepatizon_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> IGNATIUS_DUST = ITEMS.register("ignatius_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> INFUSCOLIUM_DUST = ITEMS.register("infuscolium_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> INOLASHITE_DUST = ITEMS.register("inolashite_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> IRON_DUST = ITEMS.register("iron_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> KALENDRITE_DUST = ITEMS.register("kalendrite_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> KRIK_DUST = ITEMS.register("krik_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> LEMURITE_DUST = ITEMS.register("lemurite_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ALDUORITE_DUST = ITEMS.register("alduorite_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> AMORDRINE_DUST = ITEMS.register("amordrine_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ANGMALLEN_DUST = ITEMS.register("angmallen_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ASTRAL_SILVER_DUST = ITEMS.register("astral_silver_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ATLARUS_DUST = ITEMS.register("atlarus_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> BLACK_STEEL_DUST = ITEMS.register("black_steel_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> BRASS_DUST = ITEMS.register("brass_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> BRONZE_DUST = ITEMS.register("bronze_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> CARMOT_DUST = ITEMS.register("carmot_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> CELENEGIL_DUST = ITEMS.register("celenegil_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> CERUCLASE_DUST = ITEMS.register("ceruclase_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> COPPER_DUST = ITEMS.register("copper_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DUSTEAL = ITEMS.register("dusteal", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DUSTED = ITEMS.register("dusted", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DUSTELLOW = ITEMS.register("dustellow", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DUSTIME = ITEMS.register("dustime", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DUSTINK = ITEMS.register("dustink", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DUSTINKY = ITEMS.register("dustinky", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DUSTLACK = ITEMS.register("dustlack", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DUSTLUE = ITEMS.register("dustlue", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DUSTOLD = ITEMS.register("dustold", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DUSTREEN = ITEMS.register("dustreen", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DUSTRIMSON = ITEMS.register("dustrimson", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DUSTURPLE = ITEMS.register("dusturple", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+
+
+    //ingot
+    public static final RegistryObject<Item> ADAMANTINE_INGOT = ITEMS.register("adamantine_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> QUICKSILVER_INGOT = ITEMS.register("quicksilver_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> RUBRACIUM_INGOT = ITEMS.register("rubracium_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SANGUINITE_INGOT = ITEMS.register("sanguinite_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SHADOW_IRON_INGOT = ITEMS.register("shadow_iron_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SHADOW_STEEL_INGOT = ITEMS.register("shadow_steel_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SILVER_INGOT = ITEMS.register("silver_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> STEEL_INGOT = ITEMS.register("steel_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> TARTARITE_INGOT = ITEMS.register("tartarite_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> TIN_INGOT = ITEMS.register("tin_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> VULCANITE_INGOT = ITEMS.register("vulcanite_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> VYROXERES_INGOT = ITEMS.register("vyroxeres_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ZINC_INGOT = ITEMS.register("zinc_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> LUTETIUM_INGOT = ITEMS.register("lutetium_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> MANGANESE_INGOT = ITEMS.register("manganese_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> MEUTOITE_INGOT = ITEMS.register("meutoite_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> MIDASIUM_INGOT = ITEMS.register("midasium_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> MITHRIL_INGOT = ITEMS.register("mithril_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ORICHALCUM_INGOT = ITEMS.register("orichalcum_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> OSMIUM_INGOT = ITEMS.register("osmium_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> OURECLASE_INGOT = ITEMS.register("oureclase_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> PLATINUM_INGOT = ITEMS.register("platinum_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> PROMETHEUM_INGOT = ITEMS.register("prometheum_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DAMASCUS_STEEL_INGOT = ITEMS.register("damascus_steel_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DEEP_IRON_INGOT = ITEMS.register("deep_iron_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DESICHALKOS_INGOT = ITEMS.register("desichalkos_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ELECTRUM_INGOT = ITEMS.register("electrum_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ETHRERIUM_INGOT = ITEMS.register("etherium_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> EXIMITE_INGOT = ITEMS.register("eximite_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> HADEROTH_INGOT = ITEMS.register("haderoth_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> HEPATIZON_INGOT = ITEMS.register("hepatizon_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> IGNATIUS_INGOT = ITEMS.register("ignatius_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> INFUSCOLIUM_INGOT = ITEMS.register("infuscolium_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> INOLASHITE_INGOT = ITEMS.register("inolashite_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> KALENDRITE_INGOT = ITEMS.register("kalendrite_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> KRIK_INGOT = ITEMS.register("krik_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> LEMURITE_INGOT = ITEMS.register("lemurite_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ALDUORITE_INGOT = ITEMS.register("alduorite_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> AMORDRINE_INGOT = ITEMS.register("amordrine_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ANGMALLEN_INGOT = ITEMS.register("angmallen_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ASTRAL_SILVER_INGOT = ITEMS.register("astral_silver_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ATLARUS_INGOT = ITEMS.register("atlarus_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> BLACK_STEEL_INGOT = ITEMS.register("black_steel_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> BRASS_INGOT = ITEMS.register("brass_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> BRONZE_INGOT = ITEMS.register("bronze_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> CARMOT_INGOT = ITEMS.register("carmot_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> CELENEGIL_INGOT = ITEMS.register("celenegil_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> CERUCLASE_INGOT = ITEMS.register("ceruclase_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> COPPER_INGOT = ITEMS.register("copper_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> MALACHITE = ITEMS.register("malachite", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+
+
+    //Coins
+    public static final RegistryObject<Item> COINS = ITEMS.register("coins", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+
+
+    //Item divers
+    public static final RegistryObject<Item> GREENDYE = ITEMS.register("greendye", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> STONENGOT = ITEMS.register("stonengot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> CRYSTALBLUE = ITEMS.register("crystalbleu", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> CRYSTALNOIR = ITEMS.register("crystalnoir", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> CRYSTALORANGE = ITEMS.register("crystalorange", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> CRYSTALROUGE = ITEMS.register("crystalrouge", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> CRYSTALVIOLET = ITEMS.register("crystalviolet", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SHARDED = ITEMS.register("sharded", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SHARDHITE = ITEMS.register("shardhite", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SHARDLUE = ITEMS.register("shardlue", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SHARDMBER = ITEMS.register("shardmber", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SHARDREEN = ITEMS.register("shardreen", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SHARDURPLE = ITEMS.register("shardurple", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ESSENCE_ALOESWOOD = ITEMS.register("essence_aloeswood", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ESSENCE_APPLE = ITEMS.register("essence_apple", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ESSENCE_CLAM = ITEMS.register("essence_clam", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ESSENCE_FRANKINCENSE = ITEMS.register("essence_frankincense", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ESSENCE_ICE = ITEMS.register("essence_ice", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ESSENCE_LAVENDER = ITEMS.register("essence_lavender", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ESSENCE_MINT = ITEMS.register("essence_mint", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ESSENCE_ROSE = ITEMS.register("essence_rose", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ESSENCE_SANDALWOOD = ITEMS.register("essence_sandalwood", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ESSENCE_VANILLA = ITEMS.register("essence_vanilla", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ESSENCE_YUZU = ITEMS.register("essence_yuzu", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> FRAGMENT_NOIR = ITEMS.register("fragment_noir", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> FRAGMENT_JAUNE = ITEMS.register("fragment_jaune", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> FRAGMENT_ORANGE = ITEMS.register("fragment_orange", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> FRAGMENT_CYAN = ITEMS.register("fragment_cyan", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> FRAGMENT_VERT = ITEMS.register("fragment_vert", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> FRAGMENT_BLEU = ITEMS.register("fragment_bleu", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> FRAGMENT_MAGENTA = ITEMS.register("fragment_magenta", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> FRAGMENT_VIOLET = ITEMS.register("fragment_violet", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> FRAGMENT_ROSE = ITEMS.register("fragment_rose", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> FRAGMENT_ROUGE = ITEMS.register("fragment_rouge", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> NAGA_SCALE = ITEMS.register("naga_scale", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> NPC_SAC = ITEMS.register("npc_sac", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> NPC_KEY_ONE = ITEMS.register("npc_key_one", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> NPC_KEY_TWO = ITEMS.register("npc_key_two", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> NPC_FIRE = ITEMS.register("npc_fire", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> NPC_SKULL = ITEMS.register("npc_skull", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> NPC_SCROLL = ITEMS.register("npc_scroll", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> NPC_COLLAR = ITEMS.register("npc_collar", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> NPC_MASK = ITEMS.register("npc_mask", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    //public static final RegistryObject<Item> FRAGMENT_ROUGE = ITEMS.register("fragment_noir", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+
+
+
+
+
+
+
+
+
+
+    public static void register(IEventBus eventBus){
+        ITEMS.register(eventBus);
+    }
+
+}
