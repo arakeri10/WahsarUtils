@@ -1,8 +1,8 @@
 package fr.saofrance.saoutils.item;
 
 import fr.saofrance.saoutils.Main;
-import net.minecraft.item.Item;
-import net.minecraft.item.ItemGroup;
+import net.minecraft.inventory.EquipmentSlotType;
+import net.minecraft.item.*;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.RegistryObject;
 import net.minecraftforge.registries.DeferredRegister;
@@ -187,6 +187,24 @@ public class ModItems {
     public static final RegistryObject<Item> NPC_MASK = ITEMS.register("npc_mask", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     //public static final RegistryObject<Item> FRAGMENT_ROUGE = ITEMS.register("fragment_noir", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
 
+
+    //Sword
+    public static final RegistryObject<Item> VYROXERES_SWORD = ITEMS.register("vyroxeres_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 44, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+
+    //Tools
+        //Pickaxe
+    public static final RegistryObject<Item> VYROXERES_PICKAXE = ITEMS.register("vyroxeres_pickaxe", () -> new PickaxeItem(ModItemTier.EQUILIBRAGE, 0, -3f, new Item.Properties().group(ModItemGroup.SAO_TOOL_GROUP)));
+        //Axe
+    public static final RegistryObject<Item> AXE_Three = ITEMS.register("axe_three", () -> new AxeItem(ModItemTier.EQUILIBRAGE, 0, -3f, new Item.Properties().group(ModItemGroup.SAO_TOOL_GROUP)));
+        //Shovel
+
+        //Hoe
+
+    //Armor
+    public static final RegistryObject<Item> VYROXERES_BOOTS = ITEMS.register("vyroxeres_boots", () -> new ArmorItem(ModArmorMaterial.EQUILIBRAGE, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> VYROXERES_LEGGINGS = ITEMS.register("vyroxeres_leggings", () -> new ArmorItem(ModArmorMaterial.EQUILIBRAGE, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> VYROXERES_CHESTPLATE = ITEMS.register("vyroxeres_chestplate", () -> new ArmorItem(ModArmorMaterial.EQUILIBRAGE, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> VYROXERES_HELMET = ITEMS.register("vyroxeres_helmet", () -> new ArmorItem(ModArmorMaterial.EQUILIBRAGE, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
 
 
 

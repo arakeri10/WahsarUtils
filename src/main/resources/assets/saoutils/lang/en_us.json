@@ -120,6 +120,17 @@
   "block.saoutils.adamantine_ore": "Adamantine Ore",
 
 
+  "item.saoutils.vyroxeres_sword": "Vyroxeres Sword",
+  "item.saoutils.vyroxeres_pickaxe": "Vyroxeres Pickaxe",
+  "item.saoutils.axe_three": "Axe Three",
+
+  "item.saoutils.vyroxeres_helmet": "Vyroxeres Helmet",
+  "item.saoutils.vyroxeres_chestplate": "Vyroxeres Chestplate",
+  "item.saoutils.vyroxeres_leggings": "Vyroxeres Leggings",
+  "item.saoutils.vyroxeres_boots": "Vyroxeres Boots",
+
+
+
 
 
   "item.saoutils.coins": "10 000 Kolhs Coins",
@@ -129,5 +140,6 @@
   "itemGroup.SAOUtilsBlocksTab" : "SAOUtils Blocks Tab",
   "itemGroup.SAOUtilsSwordsTab" : "SAOUtils Swords Tab",
   "itemGroup.SAOUtilsArmorsTab" : "SAOUtils Armors Tab",
+  "itemGroup.SAOUtilsToolsTab" : "SAOUtils Tools Tab",
   "itemGroup.SAOUtilsFoodsTab" : "SAOUtils Foods Tab"
 }

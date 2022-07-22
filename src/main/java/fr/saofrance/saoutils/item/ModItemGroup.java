@@ -40,4 +40,11 @@ public class ModItemGroup {
         }
     };
 
+    public static final ItemGroup SAO_TOOL_GROUP = new ItemGroup("SAOUtilsToolsTab") {
+        @Override
+        public ItemStack createIcon() {
+            return new ItemStack(ModItems.SAO_LOGO.get());
+        }
+    };
+
 }
