@@ -137,9 +137,6 @@ public class ModItems {
     public static final RegistryObject<Item> MALACHITE = ITEMS.register("malachite", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
 
 
-    //Coins
-    public static final RegistryObject<Item> COINS = ITEMS.register("coins", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
-
 
     //Item divers
     public static final RegistryObject<Item> GREENDYE = ITEMS.register("greendye", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
@@ -188,11 +185,11 @@ public class ModItems {
 
     public static final RegistryObject<Item> ALPHA_FUR = ITEMS.register("alpha_fur", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> AMBER = ITEMS.register("amber", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
-    public static final RegistryObject<Item> AMATHIST = ITEMS.register("amathist", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
-    public static final RegistryObject<Item> OAK_BUCHE = ITEMS.register("oak_buche", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
-    public static final RegistryObject<Item> ACACIA_BUCHE = ITEMS.register("acacia_buche", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
-    public static final RegistryObject<Item> SPRUCE_BUCHE = ITEMS.register("spruce_buche", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
-    public static final RegistryObject<Item> BIRCH_BUCHE = ITEMS.register("birch_buche", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> AMETHYST = ITEMS.register("amethyst", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> OAK_LOG = ITEMS.register("oak_log", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ACACIA_LOG = ITEMS.register("acacia_log", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SPRUCE_LOG = ITEMS.register("spruce_log", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> BIRCH_LOG = ITEMS.register("birch_log", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> KOHLS = ITEMS.register("kohls", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> KILO_KOHLS = ITEMS.register("kilo_kohls", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> MEGA_KOHLS = ITEMS.register("mega_kohls", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
@@ -202,22 +199,22 @@ public class ModItems {
     public static final RegistryObject<Item> SMALL_SPIDER = ITEMS.register("small_spider", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> GAIA_INGOT = ITEMS.register("gaia_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> GRASS_HORN = ITEMS.register("grass_horn", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
-    public static final RegistryObject<Item> GRASS_LEAVES = ITEMS.register("grass_leaves", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> LEAVES_HORN = ITEMS.register("leaves_horn", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> SNOW_HORN = ITEMS.register("snow_horn", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> MINT_LEAF = ITEMS.register("mint_leaf", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> RAW_LEAF = ITEMS.register("raw_leaf", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> BANDIT_BAG = ITEMS.register("bandit_bag", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
-    public static final RegistryObject<Item> DIAMON_COIN = ITEMS.register("diamon_coin", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> DIAMOND_COIN = ITEMS.register("diamond_coin", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> EMERALD_COIN = ITEMS.register("emerald_coin", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> GOLD_COIN = ITEMS.register("gold_coin", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> WOOD_COIN = ITEMS.register("wood_coin", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> IRON_COIN = ITEMS.register("iron_coin", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> BRONZE_COIN = ITEMS.register("bronze_coin", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> STONE_COIN = ITEMS.register("stone_coin", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
-    public static final RegistryObject<Item> ACACIA_PLANCHE = ITEMS.register("acacia_planche", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
-    public static final RegistryObject<Item> BIRCH_PLANCHE = ITEMS.register("birch_planche", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
-    public static final RegistryObject<Item> OAK_PLANCHE = ITEMS.register("oak_planche", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
-    public static final RegistryObject<Item> SPRUCE_PLANCHE = ITEMS.register("spruce_planche", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ACACIA_PLANK = ITEMS.register("acacia_plank", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> BIRCH_PLANK = ITEMS.register("birch_plank", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> OAK_PLANK = ITEMS.register("oak_plank", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SPRUCE_PLANK = ITEMS.register("spruce_plank", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> SAPPHIRE = ITEMS.register("sapphire", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> YELLOW_SCROLL = ITEMS.register("yellow_scroll", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> WHITE_SCROLL = ITEMS.register("white_scroll", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
@@ -248,6 +245,9 @@ public class ModItems {
     public static final RegistryObject<Item> VYROXERES_LEGGINGS = ITEMS.register("vyroxeres_leggings", () -> new ArmorItem(ModArmorMaterial.VYROXERES, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
     public static final RegistryObject<Item> VYROXERES_CHESTPLATE = ITEMS.register("vyroxeres_chestplate", () -> new ArmorItem(ModArmorMaterial.VYROXERES, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
     public static final RegistryObject<Item> VYROXERES_HELMET = ITEMS.register("vyroxeres_helmet", () -> new ArmorItem(ModArmorMaterial.VYROXERES, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    //Food
+    public static final RegistryObject<Item> MEAT = ITEMS.register("meat", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_FOOD_GROUP).food(new Food.Builder().saturation(1.5f).hunger(4).build())));
 
 
 
