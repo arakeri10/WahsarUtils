@@ -310,6 +310,116 @@ public class ModItems {
     public static final RegistryObject<Item> VYROXERES_CHESTPLATE = ITEMS.register("vyroxeres_chestplate", () -> new ArmorItem(ModArmorMaterial.VYROXERES, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
     public static final RegistryObject<Item> VYROXERES_HELMET = ITEMS.register("vyroxeres_helmet", () -> new ArmorItem(ModArmorMaterial.VYROXERES, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
 
+    public static final RegistryObject<Item> BRONZE_BOOTS = ITEMS.register("bronze_boots", () -> new ArmorItem(ModArmorMaterial.BRONZE, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> BRONZE_LEGGINGS = ITEMS.register("bronze_leggings", () -> new ArmorItem(ModArmorMaterial.BRONZE, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> BRONZE_CHESTPLATE = ITEMS.register("bronze_chestplate", () -> new ArmorItem(ModArmorMaterial.BRONZE, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> BRONZE_HELMET = ITEMS.register("bronze_helmet", () -> new ArmorItem(ModArmorMaterial.BRONZE, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> STEELEAF_BOOTS = ITEMS.register("steeleaf_boots", () -> new ArmorItem(ModArmorMaterial.STEELEAF, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> STEELEAF_LEGGINGS = ITEMS.register("steeleaf_leggings", () -> new ArmorItem(ModArmorMaterial.STEELEAF, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> STEELEAF_CHESTPLATE = ITEMS.register("steeleaf_chestplate", () -> new ArmorItem(ModArmorMaterial.STEELEAF, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> STEELEAF_HELMET = ITEMS.register("steeleaf_helmet", () -> new ArmorItem(ModArmorMaterial.STEELEAF, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> DAMASCUS_STEEL_BOOTS = ITEMS.register("damascus_steel_boots", () -> new ArmorItem(ModArmorMaterial.DAMASCUS_STEEL, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> DAMASCUS_STEEL_LEGGINGS = ITEMS.register("damascus_steel_leggings", () -> new ArmorItem(ModArmorMaterial.DAMASCUS_STEEL, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> DAMASCUS_STEEL_CHESTPLATE = ITEMS.register("damascus_steel_chestplate", () -> new ArmorItem(ModArmorMaterial.DAMASCUS_STEEL, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> DAMASCUS_STEEL_HELMET = ITEMS.register("damascus_steel_helmet", () -> new ArmorItem(ModArmorMaterial.DAMASCUS_STEEL, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> SILVER_BOOTS = ITEMS.register("silver_boots", () -> new ArmorItem(ModArmorMaterial.SILVER, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> SILVER_LEGGINGS = ITEMS.register("silver_leggings", () -> new ArmorItem(ModArmorMaterial.SILVER, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> SILVER_CHESTPLATE = ITEMS.register("silver_chestplate", () -> new ArmorItem(ModArmorMaterial.SILVER, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> SILVER_HELMET = ITEMS.register("silver_helmet", () -> new ArmorItem(ModArmorMaterial.SILVER, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> MITHRIL_BOOTS = ITEMS.register("mithril_boots", () -> new ArmorItem(ModArmorMaterial.MITHRIL, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> MITHRIL_LEGGINGS = ITEMS.register("mithril_leggings", () -> new ArmorItem(ModArmorMaterial.MITHRIL, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> MITHRIL_CHESTPLATE = ITEMS.register("mithril_chestplate", () -> new ArmorItem(ModArmorMaterial.MITHRIL, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> MITHRIL_HELMET = ITEMS.register("mithril_helmet", () -> new ArmorItem(ModArmorMaterial.MITHRIL, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> ORICHALCUM_BOOTS = ITEMS.register("orichalcum_boots", () -> new ArmorItem(ModArmorMaterial.ORICHALCUM, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> ORICHALCUM_LEGGINGS = ITEMS.register("orichalcum_leggings", () -> new ArmorItem(ModArmorMaterial.ORICHALCUM, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> ORICHALCUM_CHESTPLATE = ITEMS.register("orichalcum_chestplate", () -> new ArmorItem(ModArmorMaterial.ORICHALCUM, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> ORICHALCUM_HELMET = ITEMS.register("orichalcum_helmet", () -> new ArmorItem(ModArmorMaterial.ORICHALCUM, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> CERUCLASE_BOOTS = ITEMS.register("ceruclase_boots", () -> new ArmorItem(ModArmorMaterial.CERUCLASE, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> CERUCLASE_LEGGINGS = ITEMS.register("ceruclase_leggings", () -> new ArmorItem(ModArmorMaterial.CERUCLASE, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> CERUCLASE_CHESTPLATE = ITEMS.register("ceruclase_chestplate", () -> new ArmorItem(ModArmorMaterial.CERUCLASE, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> CERUCLASE_HELMET = ITEMS.register("ceruclase_helmet", () -> new ArmorItem(ModArmorMaterial.CERUCLASE, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> VULCANITE_BOOTS = ITEMS.register("vulcanite_boots", () -> new ArmorItem(ModArmorMaterial.VULCANITE, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> VULCANITE_LEGGINGS = ITEMS.register("vulcanite_leggings", () -> new ArmorItem(ModArmorMaterial.VULCANITE, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> VULCANITE_CHESTPLATE = ITEMS.register("vulcanite_chestplate", () -> new ArmorItem(ModArmorMaterial.VULCANITE, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> VULCANITE_HELMET = ITEMS.register("vulcanite_helmet", () -> new ArmorItem(ModArmorMaterial.VULCANITE, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> STEEL_BOOTS = ITEMS.register("steel_boots", () -> new ArmorItem(ModArmorMaterial.STEEL, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> STEEL_LEGGINGS = ITEMS.register("steel_leggings", () -> new ArmorItem(ModArmorMaterial.STEEL, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> STEEL_CHESTPLATE = ITEMS.register("steel_chestplate", () -> new ArmorItem(ModArmorMaterial.STEEL, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> STEEL_HELMET = ITEMS.register("steel_helmet", () -> new ArmorItem(ModArmorMaterial.STEEL, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> CELENEGIL_BOOTS = ITEMS.register("celenegil_boots", () -> new ArmorItem(ModArmorMaterial.CELENEGIL, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> CELENEGIL_LEGGINGS = ITEMS.register("celenegil_leggings", () -> new ArmorItem(ModArmorMaterial.CELENEGIL, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> CELENEGIL_CHESTPLATE = ITEMS.register("celenegil_chestplate", () -> new ArmorItem(ModArmorMaterial.CELENEGIL, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> CELENEGIL_HELMET = ITEMS.register("celenegil_helmet", () -> new ArmorItem(ModArmorMaterial.CELENEGIL, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> ARCTICARMOR_BOOTS = ITEMS.register("arcticarmor_boots", () -> new ArmorItem(ModArmorMaterial.ARCTICARMOR, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> ARCTICARMOR_LEGGINGS = ITEMS.register("arcticarmor_leggings", () -> new ArmorItem(ModArmorMaterial.ARCTICARMOR, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> ARCTICARMOR_CHESTPLATE = ITEMS.register("arcticarmor_chestplate", () -> new ArmorItem(ModArmorMaterial.ARCTICARMOR, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> ARCTICARMOR_HELMET = ITEMS.register("arcticarmor_helmet", () -> new ArmorItem(ModArmorMaterial.ARCTICARMOR, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> PLATINUM_BOOTS = ITEMS.register("platinum_boots", () -> new ArmorItem(ModArmorMaterial.PLATINUM, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> PLATINUM_LEGGINGS = ITEMS.register("platinum_leggings", () -> new ArmorItem(ModArmorMaterial.PLATINUM, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> PLATINUM_CHESTPLATE = ITEMS.register("platinum_chestplate", () -> new ArmorItem(ModArmorMaterial.PLATINUM, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> PLATINUM_HELMET = ITEMS.register("platinum_helmet", () -> new ArmorItem(ModArmorMaterial.PLATINUM, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> BRASS_BOOTS = ITEMS.register("brass_boots", () -> new ArmorItem(ModArmorMaterial.BRASS, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> BRASS_LEGGINGS = ITEMS.register("brass_leggings", () -> new ArmorItem(ModArmorMaterial.BRASS, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> BRASS_CHESTPLATE = ITEMS.register("brass_chestplate", () -> new ArmorItem(ModArmorMaterial.BRASS, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> BRASS_HELMET = ITEMS.register("brass_helmet", () -> new ArmorItem(ModArmorMaterial.BRASS, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> NAGA_SCALE_BOOTS = ITEMS.register("naga_scale_boots", () -> new ArmorItem(ModArmorMaterial.EMERALD, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> NAGA_SCALE_LEGGINGS = ITEMS.register("naga_scale_leggings", () -> new ArmorItem(ModArmorMaterial.NAGA, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> NAGA_SCALE_CHESTPLATE = ITEMS.register("naga_scale_chestplate", () -> new ArmorItem(ModArmorMaterial.NAGA, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    //public static final RegistryObject<Item> NAGA_SCALE_HELMET = ITEMS.register("naga_scale_helmet", () -> new ArmorItem(ModArmorMaterial.NAGA, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> TARTARITE_BOOTS = ITEMS.register("tartarite_boots", () -> new ArmorItem(ModArmorMaterial.TARTARITE, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> TARTARITE_LEGGINGS = ITEMS.register("tartarite_leggings", () -> new ArmorItem(ModArmorMaterial.TARTARITE, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> TARTARITE_CHESTPLATE = ITEMS.register("tartarite_chestplate", () -> new ArmorItem(ModArmorMaterial.TARTARITE, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> TARTARITE_HELMET = ITEMS.register("tartarite_helmet", () -> new ArmorItem(ModArmorMaterial.TARTARITE, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> ADAMANTINE_BOOTS = ITEMS.register("adamantine_boots", () -> new ArmorItem(ModArmorMaterial.ADAMANTINE, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> ADAMANTINE_LEGGINGS = ITEMS.register("adamantine_leggings", () -> new ArmorItem(ModArmorMaterial.ADAMANTINE, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> ADAMANTINE_CHESTPLATE = ITEMS.register("adamantine_chestplate", () -> new ArmorItem(ModArmorMaterial.ADAMANTINE, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> ADAMANTINE_HELMET = ITEMS.register("adamantine_helmet", () -> new ArmorItem(ModArmorMaterial.ADAMANTINE, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> SHADOW_IRON_BOOTS = ITEMS.register("shadow_iron_boots", () -> new ArmorItem(ModArmorMaterial.SHADOW_IRON, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> SHADOW_IRON_LEGGINGS = ITEMS.register("shadow_iron_leggings", () -> new ArmorItem(ModArmorMaterial.SHADOW_IRON, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> SHADOW_IRON_CHESTPLATE = ITEMS.register("shadow_iron_chestplate", () -> new ArmorItem(ModArmorMaterial.SHADOW_IRON, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> SHADOW_IRON_HELMET = ITEMS.register("shadow_iron_helmet", () -> new ArmorItem(ModArmorMaterial.SHADOW_IRON, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> AMORDRINE_BOOTS = ITEMS.register("amordrine_boots", () -> new ArmorItem(ModArmorMaterial.AMORDRINE, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> AMORDRINE_LEGGINGS = ITEMS.register("amordrine_leggings", () -> new ArmorItem(ModArmorMaterial.AMORDRINE, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> AMORDRINE_CHESTPLATE = ITEMS.register("amordrine_chestplate", () -> new ArmorItem(ModArmorMaterial.AMORDRINE, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> AMORDRINE_HELMET = ITEMS.register("amordrine_helmet", () -> new ArmorItem(ModArmorMaterial.AMORDRINE, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> DESICHALKOS_BOOTS = ITEMS.register("desichalkos_boots", () -> new ArmorItem(ModArmorMaterial.DESICHALKOS, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> DESICHALKOS_LEGGINGS = ITEMS.register("desichalkos_leggings", () -> new ArmorItem(ModArmorMaterial.DESICHALKOS, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> DESICHALKOS_CHESTPLATE = ITEMS.register("desichalkos_chestplate", () -> new ArmorItem(ModArmorMaterial.DESICHALKOS, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> DESICHALKOS_HELMET = ITEMS.register("desichalkos_helmet", () -> new ArmorItem(ModArmorMaterial.DESICHALKOS, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> ELECTRUM_BOOTS = ITEMS.register("electrum_boots", () -> new ArmorItem(ModArmorMaterial.ELECTRUM, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> ELECTRUM_LEGGINGS = ITEMS.register("electrum_leggings", () -> new ArmorItem(ModArmorMaterial.ELECTRUM, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> ELECTRUM_CHESTPLATE = ITEMS.register("electrum_chestplate", () -> new ArmorItem(ModArmorMaterial.ELECTRUM, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> ELECTRUM_HELMET = ITEMS.register("electrum_helmet", () -> new ArmorItem(ModArmorMaterial.ELECTRUM, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> INOLASHITE_BOOTS = ITEMS.register("inolashite_boots", () -> new ArmorItem(ModArmorMaterial.INOLASHITE, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> INOLASHITE_LEGGINGS = ITEMS.register("inolashite_leggings", () -> new ArmorItem(ModArmorMaterial.INOLASHITE, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> INOLASHITE_CHESTPLATE = ITEMS.register("inolashite_chestplate", () -> new ArmorItem(ModArmorMaterial.INOLASHITE, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> INOLASHITE_HELMET = ITEMS.register("inolashite_helmet", () -> new ArmorItem(ModArmorMaterial.INOLASHITE, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
+    public static final RegistryObject<Item> COPPER_BOOTS = ITEMS.register("copper_boots", () -> new ArmorItem(ModArmorMaterial.COPPER, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> COPPER_LEGGINGS = ITEMS.register("copper_leggings", () -> new ArmorItem(ModArmorMaterial.COPPER, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> COPPER_CHESTPLATE = ITEMS.register("copper_chestplate", () -> new ArmorItem(ModArmorMaterial.COPPER, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+    public static final RegistryObject<Item> COPPER_HELMET = ITEMS.register("copper_helmet", () -> new ArmorItem(ModArmorMaterial.COPPER, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+
     //Food
     public static final RegistryObject<Item> MEAT = ITEMS.register("meat", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_FOOD_GROUP).food(new Food.Builder().saturation(1.5f).hunger(4).build())));
 

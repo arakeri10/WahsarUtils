@@ -14,7 +14,31 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import java.util.function.Supplier;
 
 public enum ModArmorMaterial implements IArmorMaterial {
-    VYROXERES("vyroxeres", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166)));
+    VYROXERES("vyroxeres", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    BRONZE("bronze", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    STEELEAF("steeleaf", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    DAMASCUS_STEEL("damascus_steel", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    SILVER("silver", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    MITHRIL("mithril", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    ORICHALCUM("orichalcum", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    CERUCLASE("ceruclase", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    VULCANITE("vulcanite", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    STEEL("steel", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    CELENEGIL("celenegil", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    ARCTICARMOR("arcticarmor", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    PLATINUM("platinum", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    BRASS("brass", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    NAGA("naga", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    TARTARITE("tartarite", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    ADAMANTINE("adamantine", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    SHADOW_IRON("shadow_iron", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    AMORDRINE("amordrine", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    DESICHALKOS("desichalkos", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    ELECTRUM("electrum", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    INOLASHITE("inolashite", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    COPPER("copper", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166))),
+    EMERALD("emerald", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166)))
+    ;
 
     private static final int[] MAX_DAMAGE_ARRAY = new int[]{13, 15, 16, 11};
     private final String name;
