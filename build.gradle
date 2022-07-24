@@ -4,7 +4,7 @@ plugins {
 
 
 group = 'fr.saofrance'
-version = '1.0'
+version = '1.16.5'
 
 java {
     archivesBaseName = 'saoutils'
@@ -128,9 +128,9 @@ jar {
         attributes([
                 "Specification-Title"     : "saoutils",
                 "Specification-Vendor"    : "Arakeri10",
-                "Specification-Version"   : "1", // We are version 1 of ourselves
+                "Specification-Version"   : "1.0", // We are version 1 of ourselves
                 "Implementation-Title"    : project.name,
-                "Implementation-Version"  : project.jar.archiveVersion,
+                "Implementation-Version"  : "1.16.5",
                 "Implementation-Vendor"   : "Arakeri10",
                 "Implementation-Timestamp": new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
         ])
