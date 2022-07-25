@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "saoutils:block/shadow_iron_ore"
+  }
+}
