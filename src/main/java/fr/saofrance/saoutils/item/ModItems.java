@@ -288,12 +288,69 @@ public class ModItems {
     public static final RegistryObject<Item> WOLF_PELT_RED = ITEMS.register("wolf_pelt_red", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> WOLF_PELT_SNOWY = ITEMS.register("wolf_pelt_snowy", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> WOLF_PELT_TIMBER = ITEMS.register("wolf_pelt_timber", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+
+    public static final RegistryObject<Item> ANCIENT_COIN = ITEMS.register("ancient_coin", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ELEMENT_AIR = ITEMS.register("element_air", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ELEMENT_EARTH = ITEMS.register("element_earth", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ELEMENT_FIRE = ITEMS.register("element_fire", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ELEMENT_WATER = ITEMS.register("element_water", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> BIG_GEM_SAPPHIRE = ITEMS.register("big_gem_sapphire", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> HAMMER = ITEMS.register("hammer", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> HEART = ITEMS.register("heart", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> MONEY = ITEMS.register("money", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SKULL = ITEMS.register("skull", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SLEDGE_HAMMER = ITEMS.register("sledge_hammer", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SPELL_HOLY = ITEMS.register("spell_holy", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SPELL_ICE = ITEMS.register("spell_ice", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SPELL_LIGHTNING = ITEMS.register("spell_lightning", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SPELL_NATURE = ITEMS.register("spell_nature", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SPELL_ARCANE = ITEMS.register("spell_arcane", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SPELL_DARK = ITEMS.register("spell_dark", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SPELL_FIRE = ITEMS.register("spell_fire", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ANCIENT_SCROLL = ITEMS.register("ancient_scroll", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ARTIFACT = ITEMS.register("artifact", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> BAG = ITEMS.register("bag", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+
+
     //public static final RegistryObject<Item> ECTOPLASM = ITEMS.register("ectoplasm", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));public static final RegistryObject<Item> ECTOPLASM = ITEMS.register("ectoplasm", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
 
 
 
     //Sword
     public static final RegistryObject<Item> VYROXERES_SWORD = ITEMS.register("vyroxeres_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+
+    public static final RegistryObject<Item> COPPER_SWORD = ITEMS.register("copper_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> IVORY_SWORD = ITEMS.register("ivory_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> STEALEAF_SWORD = ITEMS.register("stealeaf_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> BANDIT_GLAIVE = ITEMS.register("bandit_glaive", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> BANDIT_AXE = ITEMS.register("bandit_axe", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> ANNEALBLADE = ITEMS.register("annealblade", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> CERUCLASE_SWORD = ITEMS.register("ceruclase_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> DRACONIC_SPEAR = ITEMS.register("draconic_spear", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> DRACONIC_HAMMER = ITEMS.register("draconic_hammer", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> ADAMANTINE_SWORD = ITEMS.register("adamantine_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> MITHRIL_SWORD = ITEMS.register("mithril_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> PROMETHEUM_SWORD = ITEMS.register("prometheum_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> QUICKSILVER_SWORD = ITEMS.register("quicksilver_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> KRIK_SWORD = ITEMS.register("krik_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> OURECLASE_SWORD = ITEMS.register("oureclase_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> SILVER_SWORD = ITEMS.register("silver_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> STEEL_SWORD = ITEMS.register("steel_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> INFECTED_SWORD = ITEMS.register("infected_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> NEBULEUSE_SPEAR = ITEMS.register("nebuleuse_spear", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> TAURUS_HAMMER = ITEMS.register("taurus_hammer", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> BRONZE_SPEAR = ITEMS.register("bronze_spear", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> BEAR_CLAW = ITEMS.register("bear_claw", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> FROST_WARHAMMER = ITEMS.register("frost_warhammer", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> BRONZE_GLAIVE = ITEMS.register("bronze_glaive", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> TARTARITE_SWORD = ITEMS.register("tartarite_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> VULCANITE_SWORD = ITEMS.register("vulcanite_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> TREANT_SWORD = ITEMS.register("treant_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> SHADOW_IRON_SWORD = ITEMS.register("shadow_iron_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> AMORDRINE_SWORD = ITEMS.register("amordrine_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> DESICHALKOS_SWORD = ITEMS.register("desichalkos_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> ELECTRUM_SWORD = ITEMS.register("electrum_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+    public static final RegistryObject<Item> INOLASHITE_SWORD = ITEMS.register("inolashite_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
 
     //Tools
         //Pickaxe
