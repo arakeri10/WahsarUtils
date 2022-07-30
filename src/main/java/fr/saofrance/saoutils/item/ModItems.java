@@ -362,6 +362,7 @@ public class ModItems {
         //Hoe
 
     //Armor
+
     public static final RegistryObject<Item> VYROXERES_BOOTS = ITEMS.register("vyroxeres_boots", () -> new ArmorItem(ModArmorMaterial.VYROXERES, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
     public static final RegistryObject<Item> VYROXERES_LEGGINGS = ITEMS.register("vyroxeres_leggings", () -> new ArmorItem(ModArmorMaterial.VYROXERES, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
     public static final RegistryObject<Item> VYROXERES_CHESTPLATE = ITEMS.register("vyroxeres_chestplate", () -> new ArmorItem(ModArmorMaterial.VYROXERES, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
