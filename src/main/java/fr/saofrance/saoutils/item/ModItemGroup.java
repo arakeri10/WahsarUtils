@@ -47,4 +47,11 @@ public class ModItemGroup {
         }
     };
 
+    public static final ItemGroup SAO_POTION_GROUP = new ItemGroup("SAOUtilsPotionsTab") {
+        @Override
+        public ItemStack createIcon() {
+            return new ItemStack(ModItems.SAO_LOGO.get());
+        }
+    };
+
 }

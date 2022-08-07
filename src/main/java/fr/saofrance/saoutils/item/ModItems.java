@@ -1,6 +1,7 @@
 package fr.saofrance.saoutils.item;
 
 import fr.saofrance.saoutils.Main;
+import fr.saofrance.saoutils.items.SAOPotion;
 import net.minecraft.inventory.EquipmentSlotType;
 import net.minecraft.item.*;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -312,8 +313,6 @@ public class ModItems {
     public static final RegistryObject<Item> BAG = ITEMS.register("bag", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
 
 
-    //public static final RegistryObject<Item> ECTOPLASM = ITEMS.register("ectoplasm", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));public static final RegistryObject<Item> ECTOPLASM = ITEMS.register("ectoplasm", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
-
 
 
     //Sword
@@ -482,8 +481,24 @@ public class ModItems {
     public static final RegistryObject<Item> MEAT = ITEMS.register("meat", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_FOOD_GROUP).food(new Food.Builder().saturation(1.5f).hunger(4).build())));
 
 
+    //Potions
+    public static final RegistryObject<Item> MAGENTA_MINOR_POTION = ITEMS.register("magenta_minor_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 5.0f));
+    public static final RegistryObject<Item> BLUE_MINOR_POTION = ITEMS.register("blue_minor_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 10.0f));
+    public static final RegistryObject<Item> CYAN_MINOR_POTION = ITEMS.register("cyan_minor_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 15.0f));
+    public static final RegistryObject<Item> GREEN_MINOR_POTION = ITEMS.register("green_minor_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 20.0f));
+    public static final RegistryObject<Item> ORANGE_MINOR_POTION = ITEMS.register("orange_minor_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 25.0f));
+    public static final RegistryObject<Item> RED_MINOR_POTION = ITEMS.register("red_minor_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 30.0f));
+    public static final RegistryObject<Item> BLACK_MINOR_POTION = ITEMS.register("black_minor_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 25.0f));
+    public static final RegistryObject<Item> WHITE_MINOR_POTION = ITEMS.register("white_minor_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 30.0f));
 
-
+    public static final RegistryObject<Item> MAGENTA_MAJOR_POTION = ITEMS.register("magenta_major_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 8.0f));
+    public static final RegistryObject<Item> BLUE_MAJOR_POTION = ITEMS.register("blue_major_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 13.0f));
+    public static final RegistryObject<Item> CYAN_MAJOR_POTION = ITEMS.register("cyan_major_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 18.0f));
+    public static final RegistryObject<Item> GREEN_MAJOR_POTION = ITEMS.register("green_major_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 23.0f));
+    public static final RegistryObject<Item> ORANGE_MAJOR_POTION = ITEMS.register("orange_major_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 28.0f));
+    public static final RegistryObject<Item> RED_MAJOR_POTION = ITEMS.register("red_major_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 33.0f));
+    public static final RegistryObject<Item> BLACK_MAJOR_POTION = ITEMS.register("black_major_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 25.0f));
+    public static final RegistryObject<Item> WHITE_MAJOR_POTION = ITEMS.register("white_major_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 30.0f));
 
 
 
