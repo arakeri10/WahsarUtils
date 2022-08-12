@@ -9,7 +9,7 @@ import net.minecraft.world.World;
 
 
 public class SAOPotion extends Item {
-    float healcount = 5.0f;
+    float healcount;
 
     public SAOPotion(Properties properties, float healcount) {
         super(properties);
@@ -22,6 +22,9 @@ public class SAOPotion extends Item {
         if (playerIn.getHealth() + healcount < playerIn.getMaxHealth()){
             itemStack.setCount(itemStack.getCount() - 1);
             playerIn.setHealth(playerIn.getHealth() + healcount);
+        } else {
+            itemStack.setCount(itemStack.getCount() - 1);
+            playerIn.setHealth(playerIn.getMaxHealth());
         }
         return super.onItemRightClick(worldIn, playerIn, handIn);
     }
