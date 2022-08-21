@@ -19,13 +19,13 @@ public class SAOPotion extends Item {
     @Override
     public ActionResult<ItemStack> onItemRightClick(World worldIn, PlayerEntity playerIn, Hand handIn) {
         ItemStack itemStack = playerIn.getHeldItem(handIn);
-        if (playerIn.getHealth() + healcount < playerIn.getMaxHealth()){
-            itemStack.setCount(itemStack.getCount() - 1);
-            playerIn.setHealth(playerIn.getHealth() + healcount);
-        } else {
-            itemStack.setCount(itemStack.getCount() - 1);
-            playerIn.setHealth(playerIn.getMaxHealth());
+        if (playerIn.getHealth() == playerIn.getMaxHealth()){
+            return super.onItemRightClick(worldIn, playerIn, handIn);
         }
+        itemStack.setCount(itemStack.getCount() - 1);
+        playerIn.setHealth(playerIn.getHealth() + healcount);
+
         return super.onItemRightClick(worldIn, playerIn, handIn);
+
     }
 }
