@@ -1,7 +1,7 @@
-package fr.saofrance.saoutils.item;
+package fr.saofrance.saoutils.items;
 
 import fr.saofrance.saoutils.Main;
-import fr.saofrance.saoutils.items.SAOPotion;
+import fr.saofrance.saoutils.item.SAOPotion;
 import net.minecraft.inventory.EquipmentSlotType;
 import net.minecraft.item.*;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -9,12 +9,14 @@ import net.minecraftforge.fml.RegistryObject;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 
+
 public class ModItems {
 
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, Main.MODID);
 
     //logo
     public static final RegistryObject<Item> SAO_LOGO = ITEMS.register("logo", () -> new Item(new Item.Properties()));
+
 
 
     //Dust
@@ -366,6 +368,12 @@ public class ModItems {
     public static final RegistryObject<Item> GREEN_BRANCHE = ITEMS.register("green_branche", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> GREEN_SHEET = ITEMS.register("green_sheet", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> GREEN_FRUIT = ITEMS.register("green_fruit", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> BROWN_LEATHER = ITEMS.register("brown_leather", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> RED_LEATHER = ITEMS.register("red_leather", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> GRAY_LEATHER = ITEMS.register("gray_leather", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> PINK_LEATHER = ITEMS.register("pink_leather", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ORANGE_LEATHER = ITEMS.register("orange_leather", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+
 
 
     //Sword
@@ -488,7 +496,6 @@ public class ModItems {
     public static final RegistryObject<Item> NAGA_SCALE_BOOTS = ITEMS.register("naga_scale_boots", () -> new ArmorItem(ModArmorMaterial.EMERALD, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
     public static final RegistryObject<Item> NAGA_SCALE_LEGGINGS = ITEMS.register("naga_scale_leggings", () -> new ArmorItem(ModArmorMaterial.NAGA, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
     public static final RegistryObject<Item> NAGA_SCALE_CHESTPLATE = ITEMS.register("naga_scale_chestplate", () -> new ArmorItem(ModArmorMaterial.NAGA, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
-    //public static final RegistryObject<Item> NAGA_SCALE_HELMET = ITEMS.register("naga_scale_helmet", () -> new ArmorItem(ModArmorMaterial.NAGA, EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
 
     public static final RegistryObject<Item> TARTARITE_BOOTS = ITEMS.register("tartarite_boots", () -> new ArmorItem(ModArmorMaterial.TARTARITE, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
     public static final RegistryObject<Item> TARTARITE_LEGGINGS = ITEMS.register("tartarite_leggings", () -> new ArmorItem(ModArmorMaterial.TARTARITE, EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));

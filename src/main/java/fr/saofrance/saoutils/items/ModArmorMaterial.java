@@ -1,4 +1,4 @@
-package fr.saofrance.saoutils.item;
+package fr.saofrance.saoutils.items;
 
 import fr.saofrance.saoutils.Main;
 import net.minecraft.inventory.EquipmentSlotType;

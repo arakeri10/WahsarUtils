@@ -1,4 +1,4 @@
-package fr.saofrance.saoutils.item;
+package fr.saofrance.saoutils.items;
 
 import net.minecraft.item.IItemTier;
 import net.minecraft.item.MinecartItem;

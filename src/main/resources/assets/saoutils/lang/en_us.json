@@ -206,6 +206,7 @@
   "block.saoutils.vulcanite_ore": "Vulcanite Ore",
   "block.saoutils.vyroxeres_ore": "Vyroxeres Ore",
   "block.saoutils.zinc_ore": "Zinc Ore",
+  "block.saoutils.sapphire_ore": "Sapphire Ore",
 
 
   "item.saoutils.copper_sword": "Copper Sword",
@@ -533,6 +534,12 @@
   "item.saoutils.green_sheet": "Green Sheet",
   "item.saoutils.green_fruit": "Green Fruit",
   "item.saoutils.phoenix_feather": "Phoenix Feather",
+  "item.saoutils.brown_leather": "Brown Leather",
+  "item.saoutils.red_leather": "Red Leather",
+  "item.saoutils.gray_leather": "Gray Leather",
+  "item.saoutils.pink_leather": "Pink Leather",
+  "item.saoutils.orange_leather": "Orange Leather",
+
 
   "item.saoutils.magenta_minor_potion": "Magenta Minor Potion",
   "item.saoutils.blue_minor_potion": "Blue Minor Potion",
@@ -564,5 +571,7 @@
   "itemGroup.SAOUtilsSwordsTab" : "SAOUtils Swords Tab",
   "itemGroup.SAOUtilsArmorsTab" : "SAOUtils Armors Tab",
   "itemGroup.SAOUtilsToolsTab" : "SAOUtils Tools Tab",
-  "itemGroup.SAOUtilsFoodsTab" : "SAOUtils Foods Tab"
+  "itemGroup.SAOUtilsFoodsTab" : "SAOUtils Foods Tab",
+  "itemGroup.SAOUtilsPotionsTab" : "SAOUtils Potions Tab",
+  "itemGroup.SAOUtilsSecretsTab" : "SAOUtils Secret Tab"
 }

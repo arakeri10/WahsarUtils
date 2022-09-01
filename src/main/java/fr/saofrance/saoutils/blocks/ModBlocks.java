@@ -1,8 +1,8 @@
-package fr.saofrance.saoutils.block;
+package fr.saofrance.saoutils.blocks;
 
 import fr.saofrance.saoutils.Main;
-import fr.saofrance.saoutils.item.ModItemGroup;
-import fr.saofrance.saoutils.item.ModItems;
+import fr.saofrance.saoutils.items.ModItemGroup;
+import fr.saofrance.saoutils.items.ModItems;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.material.Material;
@@ -57,6 +57,8 @@ public class ModBlocks {
     public static final RegistryObject<Block> VULCANITE_ORE = registerBlock("vulcanite_ore", () -> new Block(AbstractBlock.Properties.create(Material.ROCK).harvestLevel(0).harvestTool(ToolType.PICKAXE).setRequiresTool().hardnessAndResistance(5f)));
     public static final RegistryObject<Block> VYROXERES_ORE = registerBlock("vyroxeres_ore", () -> new Block(AbstractBlock.Properties.create(Material.ROCK).harvestLevel(0).harvestTool(ToolType.PICKAXE).setRequiresTool().hardnessAndResistance(5f)));
     public static final RegistryObject<Block> ZINC_ORE = registerBlock("zinc_ore", () -> new Block(AbstractBlock.Properties.create(Material.ROCK).harvestLevel(0).harvestTool(ToolType.PICKAXE).setRequiresTool().hardnessAndResistance(5f)));
+    public static final RegistryObject<Block> SAPPHIRE_ORE = registerBlock("sapphire_ore", () -> new Block(AbstractBlock.Properties.create(Material.ROCK).harvestLevel(0).harvestTool(ToolType.PICKAXE).setRequiresTool().hardnessAndResistance(5f)));
+
 
 
     private static <T extends Block>RegistryObject<T> registerBlock(String name, Supplier<T> block){
