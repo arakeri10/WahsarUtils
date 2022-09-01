@@ -1,7 +1,7 @@
 package fr.saofrance.saoutils;
 
-import fr.saofrance.saoutils.block.ModBlocks;
-import fr.saofrance.saoutils.item.ModItems;
+import fr.saofrance.saoutils.blocks.ModBlocks;
+import fr.saofrance.saoutils.items.ModItems;
 import net.minecraft.block.Block;
 import net.minecraft.block.Blocks;
 import net.minecraftforge.common.MinecraftForge;
