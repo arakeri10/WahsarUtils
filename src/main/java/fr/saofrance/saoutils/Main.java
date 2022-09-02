@@ -1,7 +1,7 @@
 package fr.saofrance.saoutils;
 
 import fr.saofrance.saoutils.blocks.ModBlocks;
-import fr.saofrance.saoutils.blocks.ModWesterosBlocks;
+//import fr.saofrance.saoutils.blocks.ModWesterosBlocks;
 import fr.saofrance.saoutils.items.ModItems;
 import net.minecraft.block.Block;
 import net.minecraft.block.Blocks;
@@ -39,7 +39,7 @@ public class Main
 
         ModItems.register(EventBus);
         ModBlocks.register(EventBus);
-        ModWesterosBlocks.register(EventBus);
+        //ModWesterosBlocks.register(EventBus);
 
         EventBus.addListener(this::setup);
         // Register the enqueueIMC method for modloading
@@ -61,7 +61,7 @@ public class Main
     }
 
     private void doClientStuff(final FMLClientSetupEvent event) {
-        RenderTypeLookup.setRenderLayer(ModWesterosBlocks.BLUE_BELLS.get(), RenderType.getCutout());
+        //RenderTypeLookup.setRenderLayer(ModWesterosBlocks.BLUE_BELLS.get(), RenderType.getCutout());
     }
 
     private void enqueueIMC(final InterModEnqueueEvent event)
