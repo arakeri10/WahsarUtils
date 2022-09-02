@@ -62,4 +62,11 @@ public class ModItemGroup {
         }
     };
 
+    public static final ItemGroup SAO_WESTEROS_GROUP = new ItemGroup("SAOUtilswesterosTab") {
+        @Override
+        public ItemStack createIcon() {
+            return new ItemStack(ModItems.SAO_LOGO.get());
+        }
+    };
+
 }
