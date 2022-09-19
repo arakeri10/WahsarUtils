@@ -562,6 +562,36 @@ public class ModItems {
 
 
 
+//    public static void overwriteJson(String playerName, UUID playerID, JSONObject jsonObject) {
+//        try (FileWriter file = new FileWriter(ReturnPath() + playerID + ".json")) {
+//            file.write(jsonObject.toJSONString());
+//            file.flush();
+//        } catch (IOException e) {
+//            WriteNewUserAccount(playerName, playerID);
+//            e.printStackTrace();
+//        }
+//    }
+//    public static void WriteNewUserAccount(String playerName, UUID playerID) {
+//        JSONObject obj = new JSONObject();
+//        String currentId = playerID.toString();
+//        obj.put("Player-Name", playerName);
+//        obj.put("UUID", currentId);
+//        obj.put("classe", "default");
+//        obj.put("skill1", 0);
+//        obj.put("skill2", 0);
+//        obj.put("ulti", 0);
+//        obj.put("pts", 0);
+//
+//        try (FileWriter file = new FileWriter(ReturnPath() + currentId + ".json")) {
+//            file.write(obj.toJSONString());
+//            file.flush();
+//        } catch (IOException e) {
+//            System.err.println("EPICKEXP : Emplacement du fichier invalide !");
+//        }
+//    }
+
+
+
     public static void register(IEventBus eventBus){
         ITEMS.register(eventBus);
     }
