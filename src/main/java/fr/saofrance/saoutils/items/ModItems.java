@@ -373,6 +373,19 @@ public class ModItems {
     public static final RegistryObject<Item> GRAY_LEATHER = ITEMS.register("gray_leather", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> PINK_LEATHER = ITEMS.register("pink_leather", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> ORANGE_LEATHER = ITEMS.register("orange_leather", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> GLAND = ITEMS.register("gland", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> JERKY_BEEF = ITEMS.register("jerky_beef", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> JERKY_CHICKEN = ITEMS.register("jerky_chicken", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> JERKY_MONSTER = ITEMS.register("jerky_monster", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> JERKY_MUTTON = ITEMS.register("jerky_mutton", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> JERKY_PORK = ITEMS.register("jerky_pork", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> JERKY_PUFFERFISH = ITEMS.register("jerky_pufferfish", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> JERKY_RABBIT = ITEMS.register("jerky_rabbit", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> ANGLER_TOOTH = ITEMS.register("angler_tooth", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+    public static final RegistryObject<Item> SILT_CRAB_CLAW = ITEMS.register("silt_crab_claw", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+
+
+
 
 
 
