@@ -1,6 +1,7 @@
 package fr.saofrance.saoutils.items;
 
 import fr.saofrance.saoutils.blocks.ModBlocks;
+import fr.saofrance.saoutils.blocks.ModFlower;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
 
@@ -65,7 +66,7 @@ public class ModItemGroup {
     public static final ItemGroup SAO_FLOWER_GROUP = new ItemGroup("SAOUtilsFlowerTab") {
         @Override
         public ItemStack createIcon() {
-            return new ItemStack(ModItems.SAO_LOGO.get());
+            return new ItemStack(ModFlower.BLACK_MYSTICAL_FLOWER.get());
         }
     };
 
