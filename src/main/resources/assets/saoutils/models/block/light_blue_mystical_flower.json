@@ -1,0 +1,6 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "all": "saoutils:block/light_blue_mystical_flower"
+  }
+}

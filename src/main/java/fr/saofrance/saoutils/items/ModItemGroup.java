@@ -55,7 +55,14 @@ public class ModItemGroup {
         }
     };
 
-    public static final ItemGroup SAO_SECRET_GROUP = new ItemGroup("SAOUtilsSecretsTab") {
+//    public static final ItemGroup SAO_SECRET_GROUP = new ItemGroup("SAOUtilsSecretsTab") {
+//        @Override
+//        public ItemStack createIcon() {
+//            return new ItemStack(ModItems.SAO_LOGO.get());
+//        }
+//    };
+
+    public static final ItemGroup SAO_FLOWER_GROUP = new ItemGroup("SAOUtilsFlowerTab") {
         @Override
         public ItemStack createIcon() {
             return new ItemStack(ModItems.SAO_LOGO.get());

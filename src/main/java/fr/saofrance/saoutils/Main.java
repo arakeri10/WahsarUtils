@@ -2,6 +2,7 @@ package fr.saofrance.saoutils;
 
 import fr.saofrance.saoutils.blocks.ModBlocks;
 //import fr.saofrance.saoutils.blocks.ModWesterosBlocks;
+import fr.saofrance.saoutils.blocks.ModFlower;
 import fr.saofrance.saoutils.items.ModItems;
 import net.minecraft.block.Block;
 import net.minecraft.block.Blocks;
@@ -39,7 +40,7 @@ public class Main
 
         ModItems.register(EventBus);
         ModBlocks.register(EventBus);
-        //ModWesterosBlocks.register(EventBus);
+        ModFlower.register(EventBus);
 
         EventBus.addListener(this::setup);
         // Register the enqueueIMC method for modloading
@@ -61,7 +62,22 @@ public class Main
     }
 
     private void doClientStuff(final FMLClientSetupEvent event) {
-        //RenderTypeLookup.setRenderLayer(ModWesterosBlocks.BLUE_BELLS.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.BLACK_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.BLUE_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.BROWN_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.CYAN_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.GRAY_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.GREEN_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.LIGHT_BLUE_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.LIGHT_GRAY_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.LIME_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.MAGENTA_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.ORANGE_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.PINK_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.PURPLE_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.RED_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.WHITE_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.YELLOW_MYSTICAL_FLOWER.get(), RenderType.getCutout());
     }
 
     private void enqueueIMC(final InterModEnqueueEvent event)
