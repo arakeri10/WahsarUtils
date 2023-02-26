@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "saoutils:block/lime_mushroom"
+  }
+}

@@ -77,6 +77,23 @@ public class Main
         RenderTypeLookup.setRenderLayer(ModFlower.RED_MYSTICAL_FLOWER.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(ModFlower.WHITE_MYSTICAL_FLOWER.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(ModFlower.YELLOW_MYSTICAL_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.BLACK_MUSHROOM.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.BLUE_MUSHROOM.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.BROWN_MUSHROOM.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.CYAN_MUSHROOM.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.GRAY_MUSHROOM.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.GREEN_MUSHROOM.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.LIGHT_GRAY_MUSHROOM.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.LIGHT_BLUE_MUSHROOM.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.LIME_MUSHROOM.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.MAGENTA_MUSHROOM.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.ORANGE_MUSHROOM.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.PINK_MUSHROOM.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.PURPLE_MUSHROOM.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.RED_MUSHROOM.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.WHITE_MUSHROOM.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(ModFlower.YELLOW_MUSHROOM.get(), RenderType.getCutout());
+
     }
 
     private void enqueueIMC(final InterModEnqueueEvent event)

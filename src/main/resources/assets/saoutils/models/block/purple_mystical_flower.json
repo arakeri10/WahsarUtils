@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cross",
   "textures": {
-    "all": "saoutils:block/purple_mystical_flower"
+    "cross": "saoutils:block/purple_mystical_flower"
   }
 }
