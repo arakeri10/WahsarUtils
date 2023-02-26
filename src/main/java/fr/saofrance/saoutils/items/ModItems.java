@@ -18,7 +18,6 @@ public class ModItems {
     public static final RegistryObject<Item> SAO_LOGO = ITEMS.register("logo", () -> new Item(new Item.Properties()));
 
 
-
     //Dust
     public static final RegistryObject<Item> ADAMANTINE_DUST = ITEMS.register("adamantine_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> QUICKSILVER_DUST = ITEMS.register("quicksilver_dust", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
@@ -573,8 +572,9 @@ public class ModItems {
     public static final RegistryObject<Item> WHITE_MAJOR_POTION = ITEMS.register("white_major_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 38.0f));
     public static final RegistryObject<Item> BLACK_MAJOR_POTION = ITEMS.register("black_major_potion", () -> new SAOPotion(new Item.Properties().group(ModItemGroup.SAO_POTION_GROUP), 43.0f));
 
+    public static final RegistryObject<Item> IVOIR_SWORD_BB = ITEMS.register("epee_en_ivoire_exotique", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+
     public static void register(IEventBus eventBus){
         ITEMS.register(eventBus);
     }
-
 }

@@ -1,7 +1,6 @@
 package fr.saofrance.saoutils;
 
 import fr.saofrance.saoutils.blocks.ModBlocks;
-//import fr.saofrance.saoutils.blocks.ModWesterosBlocks;
 import fr.saofrance.saoutils.blocks.ModFlower;
 import fr.saofrance.saoutils.items.ModItems;
 import net.minecraft.block.Block;
