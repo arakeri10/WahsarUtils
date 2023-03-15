@@ -7,8 +7,8 @@ group = 'fr.saofrance'
 version = '1.16.5'
 
 java {
-    archivesBaseName = 'saoutils'
-    toolchain.languageVersion = JavaLanguageVersion.of(8)
+    archivesBaseName = 'SAOUtils'
+    toolchain.languageVersion = JavaLanguageVersion.of(16)
 }
 
 minecraft {
@@ -112,7 +112,6 @@ dependencies {
     // that the dep is a ForgeGradle 'patcher' dependency, and its patches will be applied.
     // The userdev artifact is a special name and will get all sorts of transformations applied to it.
     minecraft 'net.minecraftforge:forge:1.16.5-36.2.39'
-    implementation files('libs/json-simple-1.1.1.jar')
 
     // Real mod deobf dependency examples - these get remapped to your current mappings
     // compileOnly fg.deobf("mezz.jei:jei-${mc_version}:${jei_version}:api") // Adds JEI API as a compile dependency
@@ -131,7 +130,7 @@ dependencies {
 jar {
     manifest {
         attributes([
-                "Specification-Title"     : "saoutils",
+                "Specification-Title"     : "SAOUtils",
                 "Specification-Vendor"    : "Arakeri10",
                 "Specification-Version"   : "1.0", // We are version 1 of ourselves
                 "Implementation-Title"    : project.name,

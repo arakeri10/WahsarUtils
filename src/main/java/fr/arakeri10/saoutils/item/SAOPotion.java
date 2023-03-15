@@ -1,4 +1,4 @@
-package fr.saofrance.saoutils.item;
+package fr.arakeri10.saoutils.item;
 
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.Item;
@@ -23,7 +23,7 @@ public class SAOPotion extends Item {
             return super.onItemRightClick(worldIn, playerIn, handIn);
         }
         itemStack.setCount(itemStack.getCount() - 1);
-        playerIn.setHealth(playerIn.getHealth() + healcount);
+        playerIn.setHealth(playerIn.getHealth() + this.healcount);
 
         return super.onItemRightClick(worldIn, playerIn, handIn);
 

@@ -1,28 +1,24 @@
-package fr.saofrance.saoutils.blocks;
+package fr.arakeri10.saoutils.blocks;
 
-import fr.saofrance.saoutils.Main;
-import fr.saofrance.saoutils.items.ModItemGroup;
-import fr.saofrance.saoutils.items.ModItems;
+import fr.arakeri10.saoutils.SAOUtils;
+import fr.arakeri10.saoutils.items.ModItemGroup;
+import fr.arakeri10.saoutils.items.ModItems;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
-import net.minecraft.block.FlowerBlock;
-import net.minecraft.block.SoundType;
 import net.minecraft.block.material.Material;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
-import net.minecraft.potion.Effects;
 import net.minecraftforge.common.ToolType;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.RegistryObject;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
-import org.lwjgl.system.CallbackI;
 
 import java.util.function.Supplier;
 
 public class ModBlocks {
 
-    public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(ForgeRegistries.BLOCKS, Main.MODID);
+    public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(ForgeRegistries.BLOCKS, SAOUtils.MODID);
 
     public static final RegistryObject<Block> ADAMANTINE_ORE = registerBlock("adamantine_ore", () -> new Block(AbstractBlock.Properties.create(Material.ROCK).harvestLevel(0).harvestTool(ToolType.PICKAXE).setRequiresTool().hardnessAndResistance(5f)));
     public static final RegistryObject<Block> LIGHT = registerBlock("light", () -> new Block(AbstractBlock.Properties.create(Material.ROCK).doesNotBlockMovement().zeroHardnessAndResistance().setLightLevel((state) -> {return 15;})));

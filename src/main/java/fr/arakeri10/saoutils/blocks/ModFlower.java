@@ -1,13 +1,15 @@
-package fr.saofrance.saoutils.blocks;
+package fr.arakeri10.saoutils.blocks;
 
-import fr.saofrance.saoutils.Main;
-import fr.saofrance.saoutils.items.ModItemGroup;
-import fr.saofrance.saoutils.items.ModItems;
+import fr.arakeri10.saoutils.SAOUtils;
+import fr.arakeri10.saoutils.items.ModItemGroup;
+import fr.arakeri10.saoutils.items.ModItems;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.FlowerBlock;
 import net.minecraft.block.SoundType;
 import net.minecraft.block.material.Material;
+import net.minecraft.client.renderer.RenderType;
+import net.minecraft.client.renderer.RenderTypeLookup;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.potion.Effects;
@@ -20,7 +22,7 @@ import java.util.function.Supplier;
 
 public class ModFlower{
 
-    public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(ForgeRegistries.BLOCKS, Main.MODID);
+    public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(ForgeRegistries.BLOCKS, SAOUtils.MODID);
 
     // flower
 
@@ -70,8 +72,8 @@ public class ModFlower{
 
     public static void register(IEventBus eventBus){
 
-
         BLOCKS.register(eventBus);
+
 
     }
 }

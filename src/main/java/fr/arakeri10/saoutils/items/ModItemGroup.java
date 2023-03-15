@@ -1,7 +1,7 @@
-package fr.saofrance.saoutils.items;
+package fr.arakeri10.saoutils.items;
 
-import fr.saofrance.saoutils.blocks.ModBlocks;
-import fr.saofrance.saoutils.blocks.ModFlower;
+import fr.arakeri10.saoutils.blocks.ModBlocks;
+import fr.arakeri10.saoutils.blocks.ModFlower;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
 
@@ -52,7 +52,7 @@ public class ModItemGroup {
     public static final ItemGroup SAO_POTION_GROUP = new ItemGroup("SAOUtilsPotionsTab") {
         @Override
         public ItemStack createIcon() {
-            return new ItemStack(ModItems.MAGENTA_MINOR_POTION.get());
+            return new ItemStack(ModPotions.MAGENTA_MINOR_POTION.get());
         }
     };
 

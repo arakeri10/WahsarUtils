@@ -1,6 +1,6 @@
-package fr.saofrance.saoutils.items;
+package fr.arakeri10.saoutils.items;
 
-import fr.saofrance.saoutils.Main;
+import fr.arakeri10.saoutils.SAOUtils;
 import net.minecraft.inventory.EquipmentSlotType;
 import net.minecraft.item.IArmorMaterial;
 import net.minecraft.item.MinecartItem;
@@ -40,7 +40,7 @@ public enum ModArmorMaterial implements IArmorMaterial {
     EMERALD("emerald", 0, new int[]{0,0,0,0}, 0, SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE, 0.0f, 0.0f, () -> Ingredient.fromItems(MinecartItem.getItemById(166)))
     ;
 
-    private static final int[] MAX_DAMAGE_ARRAY = new int[]{13, 15, 16, 11};
+    private static final int[] MAX_DAMAGE_ARRAY = new int[]{0, 0, 0, 0};
     private final String name;
     private final int maxDamageFactor;
     private final int[] damageReductionAmountArray;
@@ -83,7 +83,7 @@ public enum ModArmorMaterial implements IArmorMaterial {
 
     @OnlyIn(Dist.CLIENT)
     public String getName() {
-        return Main.MODID + ":" + this.name;
+        return SAOUtils.MODID + ":" + this.name;
     }
 
     public float getToughness() {
