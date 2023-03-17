@@ -1,8 +1,8 @@
 package fr.arakeri10.saoutils.blocks;
 
 import fr.arakeri10.saoutils.SAOUtils;
-import fr.arakeri10.saoutils.items.ModItemGroup;
-import fr.arakeri10.saoutils.items.ModItems;
+import fr.arakeri10.saoutils.items.groups.ModItemGroup;
+import fr.arakeri10.saoutils.items.items.ModItems;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.material.Material;
@@ -39,7 +39,7 @@ public class ModBlocks {
                 "alduorite_ore", "astral_silver_ore", "atlarus_ore", "carmot_ore", "ceruclase_ore", "copper_ore", "deep_iron_ore", "eximite_ore", "ignatius_ore", "infuscolium_ore", "kalendrite_ore", "lemurite_ore", "lutetium_ore", "magnesium_ore", "manganese_ore", "meutoite_ore", "midasium_ore", "mithril_ore", "orichalcum_ore", "osmium_ore", "oureclase_ore", "phosphorite_ore", "platinum_ore", "potash_ore", "prometheum_ore", "rubracium_ore", "saltpeter_ore", "sanguinite_ore", "shadow_iron_ore", "silver_ore", "sulfur_ore", "tar_ore", "tin_ore", "vulcanite_ore", "vyroxeres_ore", "zinc_ore", "sapphire_ore"
         };
         for (String block: blocks) {
-            RegistryObject<Block> BLOCK = registerBlock(block, () -> new Block(AbstractBlock.Properties.create(Material.ROCK).harvestLevel(0).harvestTool(ToolType.PICKAXE).setRequiresTool().hardnessAndResistance(5f)));
+            registerBlock(block, () -> new Block(AbstractBlock.Properties.create(Material.ROCK).harvestLevel(0).harvestTool(ToolType.PICKAXE).setRequiresTool().hardnessAndResistance(5f)));
         }
 
         BLOCKS.register(eventBus);

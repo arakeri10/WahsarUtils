@@ -9,6 +9,7 @@ public class FlowersRegitry {
 
     public static void Registry(final FMLClientSetupEvent event){
 
+
         RenderTypeLookup.setRenderLayer(ModFlower.BLACK_MYSTICAL_FLOWER.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(ModFlower.BLUE_MYSTICAL_FLOWER.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(ModFlower.BROWN_MYSTICAL_FLOWER.get(), RenderType.getCutout());

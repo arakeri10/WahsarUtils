@@ -1,7 +1,6 @@
 package fr.arakeri10.saoutils;
 
-import fr.arakeri10.saoutils.Registry.FlowersRegitry;
-import fr.arakeri10.saoutils.Registry.ItemsRegistry;
+import fr.arakeri10.saoutils.Registry.Registry;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
@@ -20,9 +19,7 @@ public class SAOUtils
 
         IEventBus EventBus = FMLJavaModLoadingContext.get().getModEventBus();
 
-        ItemsRegistry.Register(EventBus);
-
-        EventBus.addListener(FlowersRegitry::Registry);
+        Registry.Register(EventBus);
 
         MinecraftForge.EVENT_BUS.register(this);
 

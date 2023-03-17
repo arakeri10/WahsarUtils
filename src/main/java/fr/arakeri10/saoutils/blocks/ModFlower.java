@@ -1,15 +1,13 @@
 package fr.arakeri10.saoutils.blocks;
 
 import fr.arakeri10.saoutils.SAOUtils;
-import fr.arakeri10.saoutils.items.ModItemGroup;
-import fr.arakeri10.saoutils.items.ModItems;
+import fr.arakeri10.saoutils.items.groups.ModItemGroup;
+import fr.arakeri10.saoutils.items.items.ModItems;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.FlowerBlock;
 import net.minecraft.block.SoundType;
 import net.minecraft.block.material.Material;
-import net.minecraft.client.renderer.RenderType;
-import net.minecraft.client.renderer.RenderTypeLookup;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.potion.Effects;

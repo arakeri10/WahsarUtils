@@ -1,7 +1,9 @@
-package fr.arakeri10.saoutils.items;
+package fr.arakeri10.saoutils.items.groups;
 
 import fr.arakeri10.saoutils.blocks.ModBlocks;
 import fr.arakeri10.saoutils.blocks.ModFlower;
+import fr.arakeri10.saoutils.items.items.ModItems;
+import fr.arakeri10.saoutils.items.consumables.ModPotions;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
 

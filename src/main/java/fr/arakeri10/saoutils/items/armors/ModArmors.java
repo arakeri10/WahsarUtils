@@ -1,11 +1,11 @@
-package fr.arakeri10.saoutils.items;
+package fr.arakeri10.saoutils.items.armors;
 
 import fr.arakeri10.saoutils.SAOUtils;
+import fr.arakeri10.saoutils.items.groups.ModItemGroup;
 import net.minecraft.inventory.EquipmentSlotType;
 import net.minecraft.item.ArmorItem;
 import net.minecraft.item.Item;
 import net.minecraftforge.eventbus.api.IEventBus;
-import net.minecraftforge.fml.RegistryObject;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 
@@ -26,17 +26,17 @@ public class ModArmors {
         for (int i = 0; i < armors.length; i++){
             int finalI = i;
             if (armors[i].equalsIgnoreCase("naga_scale")){
-                RegistryObject<Item> BOOTS = ITEMS.register("naga_scale_boots", () -> new ArmorItem(ModArmorMaterial.EMERALD, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+                ITEMS.register("naga_scale_boots", () -> new ArmorItem(ModArmorMaterial.EMERALD, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
             }
             else {
-                RegistryObject<Item> BOOTS = ITEMS.register(armors[i] + "_boots", () -> new ArmorItem(materials[finalI], EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+                ITEMS.register(armors[i] + "_boots", () -> new ArmorItem(materials[finalI], EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
             }
-            RegistryObject<Item> LEGGINGS = ITEMS.register(armors[i] + "_leggings", () -> new ArmorItem(materials[finalI], EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+            ITEMS.register(armors[i] + "_leggings", () -> new ArmorItem(materials[finalI], EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
             if (!armors[i].equalsIgnoreCase("adamantine")){
-                RegistryObject<Item> CHESTPLATE = ITEMS.register(armors[i] + "_chestplate", () -> new ArmorItem(materials[finalI], EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+                ITEMS.register(armors[i] + "_chestplate", () -> new ArmorItem(materials[finalI], EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
             }
             if (!armors[i].equalsIgnoreCase("naga_scale")){
-                RegistryObject<Item> HELMET = ITEMS.register(armors[i] + "_helmet", () -> new ArmorItem(materials[finalI], EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+                ITEMS.register(armors[i] + "_helmet", () -> new ArmorItem(materials[finalI], EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
             }
 
         }

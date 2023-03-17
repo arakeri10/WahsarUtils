@@ -1,6 +1,9 @@
-package fr.arakeri10.saoutils.items;
+package fr.arakeri10.saoutils.items.items;
 
 import fr.arakeri10.saoutils.SAOUtils;
+import fr.arakeri10.saoutils.items.armors.ModArmorMaterial;
+import fr.arakeri10.saoutils.items.groups.ModItemGroup;
+import fr.arakeri10.saoutils.items.groups.ModItemTier;
 import net.minecraft.inventory.EquipmentSlotType;
 import net.minecraft.item.*;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -17,7 +20,7 @@ public class ModItems {
     public static final RegistryObject<Item> SAO_LOGO = ITEMS.register("logo", () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> ADAMANTINE_INGOT = ITEMS.register("adamantine_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
     public static final RegistryObject<Item> ADAMANTINE_SWORD = ITEMS.register("adamantine_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
-    public static final RegistryObject<Item> MEAT = ITEMS.register("meat", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_FOOD_GROUP).food(new Food.Builder().saturation(1.5f).hunger(4).build())));
+    public static final RegistryObject<Item> MEAT = ITEMS.register("meat", () -> new Item(new Item.Properties().group(ModItemGroup.SAO_FOOD_GROUP).food(new Food.Builder().saturation(0.5f).hunger(4).build())));
 
     public static final RegistryObject<Item> ADAMANTINE_CHESTPLATE = ITEMS.register("adamantine_chestplate", () -> new ArmorItem(ModArmorMaterial.ADAMANTINE, EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
 
@@ -30,7 +33,7 @@ public class ModItems {
         };
 
         for (String item: items) {
-            RegistryObject<Item> ITEM = ITEMS.register(item, () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
+            ITEMS.register(item, () -> new Item(new Item.Properties().group(ModItemGroup.SAO_ITEM_GROUP)));
         }
 
 
@@ -41,7 +44,7 @@ public class ModItems {
         };
 
         for (String sword: swords) {
-            RegistryObject<Item> SWORD = ITEMS.register(sword, () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
+            ITEMS.register(sword, () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.SAO_SWORD_GROUP)));
         }
 
 
@@ -52,7 +55,7 @@ public class ModItems {
         };
 
         for (String pickaxe: pickaxes) {
-            RegistryObject<Item> PICKAXE = ITEMS.register(pickaxe, () -> new PickaxeItem(ModItemTier.EQUILIBRAGE, 0, -3f, new Item.Properties().group(ModItemGroup.SAO_TOOL_GROUP)));
+            ITEMS.register(pickaxe, () -> new PickaxeItem(ModItemTier.EQUILIBRAGE, 0, -3f, new Item.Properties().group(ModItemGroup.SAO_TOOL_GROUP)));
         }
 
 
@@ -63,7 +66,7 @@ public class ModItems {
         };
 
         for (String axe: axes) {
-            RegistryObject<Item> AXE = ITEMS.register(axe, () -> new AxeItem(ModItemTier.EQUILIBRAGE, 0, -3f, new Item.Properties().group(ModItemGroup.SAO_TOOL_GROUP)));
+            ITEMS.register(axe, () -> new AxeItem(ModItemTier.EQUILIBRAGE, 0, -3f, new Item.Properties().group(ModItemGroup.SAO_TOOL_GROUP)));
         }
 
 

@@ -1,4 +1,4 @@
-package fr.arakeri10.saoutils.items;
+package fr.arakeri10.saoutils.items.armors;
 
 import fr.arakeri10.saoutils.SAOUtils;
 import net.minecraft.inventory.EquipmentSlotType;
