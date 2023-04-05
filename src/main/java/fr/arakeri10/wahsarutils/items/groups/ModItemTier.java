@@ -1,4 +1,4 @@
-package fr.arakeri10.saoutils.items.groups;
+package fr.arakeri10.wahsarutils.items.groups;
 
 import net.minecraft.item.IItemTier;
 import net.minecraft.item.MinecartItem;

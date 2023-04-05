@@ -1,4 +1,4 @@
-package fr.arakeri10.saoutils.secret.server.items;
+package fr.arakeri10.wahsarutils.secret.server.items;
 
 import net.minecraft.block.Block;
 import net.minecraft.item.BlockItem;

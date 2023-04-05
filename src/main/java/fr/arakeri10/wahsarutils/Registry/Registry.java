@@ -1,10 +1,10 @@
-package fr.arakeri10.saoutils.Registry;
+package fr.arakeri10.wahsarutils.Registry;
 
-import fr.arakeri10.saoutils.blocks.ModBlocks;
-import fr.arakeri10.saoutils.blocks.ModFlower;
-import fr.arakeri10.saoutils.items.armors.ModArmors;
-import fr.arakeri10.saoutils.items.items.ModItems;
-import fr.arakeri10.saoutils.items.consumables.ModPotions;
+import fr.arakeri10.wahsarutils.blocks.ModBlocks;
+import fr.arakeri10.wahsarutils.blocks.ModFlower;
+import fr.arakeri10.wahsarutils.items.armors.ModArmors;
+import fr.arakeri10.wahsarutils.items.items.ModItems;
+import fr.arakeri10.wahsarutils.items.consumables.ModPotions;
 import net.minecraftforge.eventbus.api.IEventBus;
 
 public class Registry {

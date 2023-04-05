@@ -1,20 +1,20 @@
-package fr.arakeri10.saoutils;
+package fr.arakeri10.wahsarutils;
 
-import fr.arakeri10.saoutils.Registry.Registry;
+import fr.arakeri10.wahsarutils.Registry.Registry;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 
 
-@Mod(SAOUtils.MODID)
-public class SAOUtils
+@Mod(WahsarUtils.MODID)
+public class WahsarUtils
 {
-    public static final String MODID = "saoutils";
+    public static final String MODID = "wahsarutils";
 
     // private static final Logger LOGGER = LogManager.getLogger();
 
-    public SAOUtils() {
+    public WahsarUtils() {
 
 
         IEventBus EventBus = FMLJavaModLoadingContext.get().getModEventBus();

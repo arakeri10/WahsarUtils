@@ -1,6 +1,6 @@
-package fr.arakeri10.saoutils.items.armors;
+package fr.arakeri10.wahsarutils.items.armors;
 
-import fr.arakeri10.saoutils.SAOUtils;
+import fr.arakeri10.wahsarutils.WahsarUtils;
 import net.minecraft.inventory.EquipmentSlotType;
 import net.minecraft.item.IArmorMaterial;
 import net.minecraft.item.MinecartItem;
@@ -83,7 +83,7 @@ public enum ModArmorMaterial implements IArmorMaterial {
 
     @OnlyIn(Dist.CLIENT)
     public String getName() {
-        return SAOUtils.MODID + ":" + this.name;
+        return WahsarUtils.MODID + ":" + this.name;
     }
 
     public float getToughness() {

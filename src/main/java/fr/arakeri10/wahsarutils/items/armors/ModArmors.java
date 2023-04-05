@@ -1,7 +1,7 @@
-package fr.arakeri10.saoutils.items.armors;
+package fr.arakeri10.wahsarutils.items.armors;
 
-import fr.arakeri10.saoutils.SAOUtils;
-import fr.arakeri10.saoutils.items.groups.ModItemGroup;
+import fr.arakeri10.wahsarutils.WahsarUtils;
+import fr.arakeri10.wahsarutils.items.groups.ModItemGroup;
 import net.minecraft.inventory.EquipmentSlotType;
 import net.minecraft.item.ArmorItem;
 import net.minecraft.item.Item;
@@ -11,7 +11,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 
 public class ModArmors {
 
-    public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, SAOUtils.MODID);
+    public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, WahsarUtils.MODID);
 
     public static void register(IEventBus eventBus){
 
@@ -26,17 +26,17 @@ public class ModArmors {
         for (int i = 0; i < armors.length; i++){
             int finalI = i;
             if (armors[i].equalsIgnoreCase("naga_scale")){
-                ITEMS.register("naga_scale_boots", () -> new ArmorItem(ModArmorMaterial.EMERALD, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+                ITEMS.register("naga_scale_boots", () -> new ArmorItem(ModArmorMaterial.EMERALD, EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.WAHSAR_ARMOR_GROUP)));
             }
             else {
-                ITEMS.register(armors[i] + "_boots", () -> new ArmorItem(materials[finalI], EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+                ITEMS.register(armors[i] + "_boots", () -> new ArmorItem(materials[finalI], EquipmentSlotType.FEET, new Item.Properties().group(ModItemGroup.WAHSAR_ARMOR_GROUP)));
             }
-            ITEMS.register(armors[i] + "_leggings", () -> new ArmorItem(materials[finalI], EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+            ITEMS.register(armors[i] + "_leggings", () -> new ArmorItem(materials[finalI], EquipmentSlotType.LEGS, new Item.Properties().group(ModItemGroup.WAHSAR_ARMOR_GROUP)));
             if (!armors[i].equalsIgnoreCase("adamantine")){
-                ITEMS.register(armors[i] + "_chestplate", () -> new ArmorItem(materials[finalI], EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+                ITEMS.register(armors[i] + "_chestplate", () -> new ArmorItem(materials[finalI], EquipmentSlotType.CHEST, new Item.Properties().group(ModItemGroup.WAHSAR_ARMOR_GROUP)));
             }
             if (!armors[i].equalsIgnoreCase("naga_scale")){
-                ITEMS.register(armors[i] + "_helmet", () -> new ArmorItem(materials[finalI], EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.SAO_ARMOR_GROUP)));
+                ITEMS.register(armors[i] + "_helmet", () -> new ArmorItem(materials[finalI], EquipmentSlotType.HEAD, new Item.Properties().group(ModItemGroup.WAHSAR_ARMOR_GROUP)));
             }
 
         }

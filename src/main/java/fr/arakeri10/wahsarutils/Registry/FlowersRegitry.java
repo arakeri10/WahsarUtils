@@ -1,6 +1,6 @@
-package fr.arakeri10.saoutils.Registry;
+package fr.arakeri10.wahsarutils.Registry;
 
-import fr.arakeri10.saoutils.blocks.ModFlower;
+import fr.arakeri10.wahsarutils.blocks.ModFlower;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.RenderTypeLookup;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
@@ -8,7 +8,6 @@ import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 public class FlowersRegitry {
 
     public static void Registry(final FMLClientSetupEvent event){
-
 
         RenderTypeLookup.setRenderLayer(ModFlower.BLACK_MYSTICAL_FLOWER.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(ModFlower.BLUE_MYSTICAL_FLOWER.get(), RenderType.getCutout());

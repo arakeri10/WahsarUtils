@@ -1,4 +1,4 @@
-package fr.arakeri10.saoutils.item;
+package fr.arakeri10.wahsarutils.item;
 
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.Item;
@@ -9,12 +9,14 @@ import net.minecraft.world.World;
 import org.jetbrains.annotations.NotNull;
 
 
-public class SAOPotion extends Item {
+public class WahsarPotion extends Item {
     float healcount;
+    int cooldown;
 
-    public SAOPotion(Properties properties, float healcount) {
+    public WahsarPotion(Properties properties, float healcount, int cooldown) {
         super(properties);
         this.healcount = healcount;
+        this.cooldown = cooldown;
     }
 
     @Override
@@ -25,7 +27,7 @@ public class SAOPotion extends Item {
         }
         itemStack.setCount(itemStack.getCount() - 1);
         playerIn.setHealth(playerIn.getHealth() + this.healcount);
-        playerIn.getCooldownTracker().setCooldown(this, 20);
+        playerIn.getCooldownTracker().setCooldown(this, this.cooldown);
 
         return super.onItemRightClick(worldIn, playerIn, handIn);
 

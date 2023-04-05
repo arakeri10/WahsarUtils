@@ -3,11 +3,11 @@ plugins {
 }
 
 
-group = 'fr.saofrance'
+group = 'fr.arakeri10'
 version = '1.16.5'
 
 java {
-    archivesBaseName = 'SAOUtils'
+    archivesBaseName = 'WahsarUtils'
     toolchain.languageVersion = JavaLanguageVersion.of(16)
 }
 
@@ -50,7 +50,7 @@ minecraft {
 
 
             mods {
-                saoutils {
+                wahsarutils {
                     source sourceSets.main
                 }
             }
@@ -65,7 +65,7 @@ minecraft {
 
 
             mods {
-                saoutils {
+                wahsarutils {
                     source sourceSets.main
                 }
             }
@@ -82,7 +82,7 @@ minecraft {
             args '--mod', 'saoutils', '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
 
             mods {
-                saoutils {
+                wahsarutils {
                     source sourceSets.main
                 }
             }
@@ -130,7 +130,7 @@ dependencies {
 jar {
     manifest {
         attributes([
-                "Specification-Title"     : "SAOUtils",
+                "Specification-Title"     : "WahsarUtils",
                 "Specification-Vendor"    : "Arakeri10",
                 "Specification-Version"   : "1.0", // We are version 1 of ourselves
                 "Implementation-Title"    : project.name,

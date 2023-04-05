@@ -1,8 +1,8 @@
-package fr.arakeri10.saoutils.blocks;
+package fr.arakeri10.wahsarutils.blocks;
 
-import fr.arakeri10.saoutils.SAOUtils;
-import fr.arakeri10.saoutils.items.groups.ModItemGroup;
-import fr.arakeri10.saoutils.items.items.ModItems;
+import fr.arakeri10.wahsarutils.WahsarUtils;
+import fr.arakeri10.wahsarutils.items.groups.ModItemGroup;
+import fr.arakeri10.wahsarutils.items.items.ModItems;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.FlowerBlock;
@@ -20,7 +20,7 @@ import java.util.function.Supplier;
 
 public class ModFlower{
 
-    public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(ForgeRegistries.BLOCKS, SAOUtils.MODID);
+    public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(ForgeRegistries.BLOCKS, WahsarUtils.MODID);
 
     // flower
 
@@ -65,7 +65,7 @@ public class ModFlower{
     }
 
     private static <T extends FlowerBlock> void registerBlockItem(String name, RegistryObject<T> block){
-        ModItems.ITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties().group(ModItemGroup.SAO_FLOWER_GROUP)));
+        ModItems.ITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties().group(ModItemGroup.WAHSAR_FLOWER_GROUP)));
     }
 
     public static void register(IEventBus eventBus){
