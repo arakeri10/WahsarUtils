@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "wahsarutils:item/prometheum_sword"
+  }
+}

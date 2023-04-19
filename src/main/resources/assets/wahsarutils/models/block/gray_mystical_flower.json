@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "wahsarutils:block/gray_mystical_flower"
+  }
+}

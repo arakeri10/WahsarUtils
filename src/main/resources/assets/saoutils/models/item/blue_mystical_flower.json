@@ -1,6 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "saoutils:block/blue_mystical_flower"
-  }
-}
