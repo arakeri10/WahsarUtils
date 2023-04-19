@@ -1,6 +1,3 @@
 {
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "wahsarutils:item/blue_minor_potion"
-  }
+  "parent": "wahsarutils:block/blue_minor_potion"
 }
