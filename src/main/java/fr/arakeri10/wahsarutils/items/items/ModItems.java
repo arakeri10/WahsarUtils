@@ -17,7 +17,7 @@ public class ModItems {
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, WahsarUtils.MODID);
 
     //logo
-    public static final RegistryObject<Item> SAO_LOGO = ITEMS.register("logo", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> WAHSAR_LOGO = ITEMS.register("logo", () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> ADAMANTINE_INGOT = ITEMS.register("adamantine_ingot", () -> new Item(new Item.Properties().group(ModItemGroup.WAHSAR_ITEM_GROUP)));
     public static final RegistryObject<Item> ADAMANTINE_SWORD = ITEMS.register("adamantine_sword", () -> new SwordItem(ModItemTier.EQUILIBRAGE, 0, 6f, new Item.Properties().group(ModItemGroup.WAHSAR_SWORD_GROUP)));
     public static final RegistryObject<Item> MEAT = ITEMS.register("meat", () -> new Item(new Item.Properties().group(ModItemGroup.WAHSAR_FOOD_GROUP).food(new Food.Builder().saturation(0.5f).hunger(4).build())));
@@ -39,7 +39,7 @@ public class ModItems {
 
 
         String[] swords = new String[]{
-                "vyroxeres_sword", "copper_sword", "ivory_sword", "stealeaf_sword", "bandit_glaive", "bandit_axe", "annealblade", "ceruclase_sword", "draconic_spear", "draconic_hammer", "mithril_sword", "prometheum_sword", "quicksilver_sword", "krik_sword", "oureclase_sword", "silver_sword", "steel_sword", "infected_sword", "nebuleuse_spear", "taurus_hammer", "bronze_spear", "bear_claw", "frost_warhammer", "bronze_glaive", "tartarite_sword", "vulcanite_sword", "treant_sword", "shadow_iron_sword", "amordrine_sword", "desichalkos_sword", "electrum_sword", "inolashite_sword", "epee_en_ivoire_exotique"
+                "vyroxeres_sword", "copper_sword", "ivory_sword", "stealeaf_sword", "bandit_glaive", "bandit_axe", "annealblade", "ceruclase_sword", "draconic_spear", "draconic_hammer", "mithril_sword", "prometheum_sword", "quicksilver_sword", "krik_sword", "oureclase_sword", "silver_sword", "steel_sword", "infected_sword", "nebuleuse_spear", "taurus_hammer", "bronze_spear", "bear_claw", "frost_warhammer", "bronze_glaive", "tartarite_sword", "vulcanite_sword", "treant_sword", "shadow_iron_sword", "amordrine_sword", "desichalkos_sword", "electrum_sword", "inolashite_sword", "epee_du_debutant", "epee_en_ivoire_classique", "epee_en_ivoire_exotique", "griffe_de_la_cockatrice_classique", "griffe_de_la_cockatrice_exotique", "dague_dent_de_sabre_classique"
 
         };
 

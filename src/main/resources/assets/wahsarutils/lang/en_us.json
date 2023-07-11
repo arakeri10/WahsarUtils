@@ -116,7 +116,6 @@
   "item.wahsarutils.copper_ingot": "Copper Ingot",
   "item.wahsarutils.malachite": "Malachite",
   "item.wahsarutils.stonengot": "Stone Ingot",
-  "item.wahsarutils.epee_en_ivoire_exotique" : "Ivoire Sword",
 
 
   "item.wahsarutils.adamantine_nugget": "Adamantine Nugget",
@@ -244,6 +243,12 @@
   "item.wahsarutils.electrum_sword": "electrum Sword",
   "item.wahsarutils.inolashite_sword": "Inolashite Sword",
   "item.wahsarutils.vyroxeres_sword": "vyroxeres Sword",
+  "item.wahsarutils.epee_du_debutant" : "Beginner Sword",
+  "item.wahsarutils.epee_en_ivoire_classique" : "Ivoire Sword",
+  "item.wahsarutils.epee_en_ivoire_exotique" : "Ivoire Sword",
+  "item.wahsarutils.griffe_de_la_cockatrice_classique" : "Cockatrice's Claw",
+  "item.wahsarutils.griffe_de_la_cockatrice_exotique" : "Cockatrice's Claw",
+  "item.wahsarutils.dague_dent_de_sabre_classique" : "SaberTooth Dagger",
 
   "item.wahsarutils.vyroxeres_pickaxe": "Vyroxeres Pickaxe",
   "item.wahsarutils.axe_three": "Axe Three",

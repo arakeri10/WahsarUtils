@@ -47,7 +47,7 @@ public class ModItemGroup {
     public static final ItemGroup WAHSAR_TOOL_GROUP = new ItemGroup("WahsarUtilsToolsTab") {
         @Override
         public ItemStack createIcon() {
-            return new ItemStack(ModItems.SAO_LOGO.get());
+            return new ItemStack(ModItems.WAHSAR_LOGO.get());
         }
     };
 

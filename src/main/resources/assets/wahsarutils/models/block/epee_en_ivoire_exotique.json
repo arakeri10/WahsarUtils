@@ -1,7 +1,7 @@
 {
 	"textures": {
-		"0": "wahsarutils:block/epee_en_ivoire_exotique",
-		"particle": "wahsarutils:block/epee_en_ivoire_exotique"
+		"0": "wahsarutils:models/item/epee_en_ivoire_exotique",
+		"particle": "wahsarutils:models/item/epee_en_ivoire_exotique"
 	},
 	"elements": [
 		{
