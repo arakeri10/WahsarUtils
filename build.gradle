@@ -134,7 +134,7 @@ jar {
                 "Specification-Vendor"    : "Arakeri10",
                 "Specification-Version"   : "2.0",
                 "Implementation-Title"    : project.name,
-                "Implementation-Version"  : "1.16.5",
+                "Implementation-Version"  : "2.0",
                 "Implementation-Vendor"   : "Arakeri10",
                 "Implementation-Timestamp": new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
         ])
