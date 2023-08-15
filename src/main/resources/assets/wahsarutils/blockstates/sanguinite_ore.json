@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/sanguinite_ore"}
+    "": {
+      "model": "wahsarutils:block/sanguinite_ore"
+    }
   }
 }

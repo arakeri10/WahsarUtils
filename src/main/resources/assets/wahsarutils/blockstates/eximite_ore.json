@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/eximite_ore"}
+    "": {
+      "model": "wahsarutils:block/eximite_ore"
+    }
   }
 }

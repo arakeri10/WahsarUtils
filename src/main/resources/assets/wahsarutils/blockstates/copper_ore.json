@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/copper_ore"}
+    "": {
+      "model": "wahsarutils:block/copper_ore"
+    }
   }
 }

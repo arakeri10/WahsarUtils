@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/sulfur_ore"}
+    "": {
+      "model": "wahsarutils:block/sulfur_ore"
+    }
   }
 }

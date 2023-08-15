@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/manganese_ore"}
+    "": {
+      "model": "wahsarutils:block/manganese_ore"
+    }
   }
 }

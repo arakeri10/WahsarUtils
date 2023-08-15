@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/osmium_ore"}
+    "": {
+      "model": "wahsarutils:block/osmium_ore"
+    }
   }
 }

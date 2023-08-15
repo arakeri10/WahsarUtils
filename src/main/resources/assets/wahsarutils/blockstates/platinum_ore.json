@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/platinum_ore"}
+    "": {
+      "model": "wahsarutils:block/platinum_ore"
+    }
   }
 }

@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/kalendrite_ore"}
+    "": {
+      "model": "wahsarutils:block/kalendrite_ore"
+    }
   }
 }

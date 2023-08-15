@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/lutetium_ore"}
+    "": {
+      "model": "wahsarutils:block/lutetium_ore"
+    }
   }
 }

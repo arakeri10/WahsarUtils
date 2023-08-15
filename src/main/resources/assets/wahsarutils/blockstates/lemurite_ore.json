@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/lemurite_ore"}
+    "": {
+      "model": "wahsarutils:block/lemurite_ore"
+    }
   }
 }

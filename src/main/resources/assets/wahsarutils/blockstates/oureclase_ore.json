@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/oureclase_ore"}
+    "": {
+      "model": "wahsarutils:block/oureclase_ore"
+    }
   }
 }

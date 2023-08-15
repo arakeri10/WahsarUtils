@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/vulcanite_ore"}
+    "": {
+      "model": "wahsarutils:block/vulcanite_ore"
+    }
   }
 }

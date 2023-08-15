@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/shadow_iron_ore"}
+    "": {
+      "model": "wahsarutils:block/shadow_iron_ore"
+    }
   }
 }

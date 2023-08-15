@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/mithril_ore"}
+    "": {
+      "model": "wahsarutils:block/mithril_ore"
+    }
   }
 }

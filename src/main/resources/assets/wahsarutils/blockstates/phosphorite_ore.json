@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/phosphorite_ore"}
+    "": {
+      "model": "wahsarutils:block/phosphorite_ore"
+    }
   }
 }

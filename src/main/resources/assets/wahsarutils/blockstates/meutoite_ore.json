@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/meutoite_ore"}
+    "": {
+      "model": "wahsarutils:block/meutoite_ore"
+    }
   }
 }

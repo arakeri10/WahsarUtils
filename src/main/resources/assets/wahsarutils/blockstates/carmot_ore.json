@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/carmot_ore"}
+    "": {
+      "model": "wahsarutils:block/carmot_ore"
+    }
   }
 }

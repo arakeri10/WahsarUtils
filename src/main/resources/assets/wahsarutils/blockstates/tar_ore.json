@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/tar_ore"}
+    "": {
+      "model": "wahsarutils:block/tar_ore"
+    }
   }
 }

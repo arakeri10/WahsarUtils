@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/rubracium_ore"}
+    "": {
+      "model": "wahsarutils:block/rubracium_ore"
+    }
   }
 }

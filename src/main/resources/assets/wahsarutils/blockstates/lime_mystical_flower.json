@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/lime_mystical_flower"}
+    "": {
+      "model": "wahsarutils:block/lime_mystical_flower"
+    }
   }
 }

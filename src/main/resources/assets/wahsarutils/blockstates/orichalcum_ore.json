@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/orichalcum_ore"}
+    "": {
+      "model": "wahsarutils:block/orichalcum_ore"
+    }
   }
 }

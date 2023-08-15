@@ -64,7 +64,6 @@
   "item.wahsarutils.dustreen": "Dustreen",
   "item.wahsarutils.dustrimson": "Dustrimson",
   "item.wahsarutils.dusturple": "Dusturple",
-
   "item.wahsarutils.adamantine_ingot": "Adamantine Ingot",
   "item.wahsarutils.quicksilver_ingot": "Quicksilver Ingot",
   "item.wahsarutils.rubracium_ingot": "Rubracium Ingot",
@@ -116,8 +115,6 @@
   "item.wahsarutils.copper_ingot": "Copper Ingot",
   "item.wahsarutils.malachite": "Malachite",
   "item.wahsarutils.stonengot": "Stone Ingot",
-
-
   "item.wahsarutils.adamantine_nugget": "Adamantine Nugget",
   "item.wahsarutils.quicksilver_nugget": "Quicksilver Nugget",
   "item.wahsarutils.rubracium_nugget": "Rubracium Nugget",
@@ -167,8 +164,6 @@
   "item.wahsarutils.celenegil_nugget": "Celenegil Nugget",
   "item.wahsarutils.ceruclase_nugget": "Ceruclase Nugget",
   "item.wahsarutils.copper_nugget": "Copper Nugget",
-
-
   "block.wahsarutils.adamantine_ore": "Adamantine Ore",
   "block.wahsarutils.alduorite_ore": "Alduorite Ore",
   "block.wahsarutils.astral_silver_ore": "Astral Silver Ore",
@@ -208,8 +203,6 @@
   "block.wahsarutils.zinc_ore": "Zinc Ore",
   "block.wahsarutils.sapphire_ore": "Sapphire Ore",
   "block.wahsarutils.light": "Invisible Light",
-
-
   "item.wahsarutils.copper_sword": "Copper Sword",
   "item.wahsarutils.ivory_sword": "Ivory Sword",
   "item.wahsarutils.stealeaf_sword": "Stealeaf Sword",
@@ -243,133 +236,107 @@
   "item.wahsarutils.electrum_sword": "electrum Sword",
   "item.wahsarutils.inolashite_sword": "Inolashite Sword",
   "item.wahsarutils.vyroxeres_sword": "vyroxeres Sword",
-  "item.wahsarutils.epee_du_debutant" : "Beginner Sword",
-  "item.wahsarutils.epee_en_ivoire_classique" : "Ivoire Sword",
-  "item.wahsarutils.epee_en_ivoire_exotique" : "Ivoire Sword",
-  "item.wahsarutils.griffe_de_la_cockatrice_classique" : "Cockatrice's Claw",
-  "item.wahsarutils.griffe_de_la_cockatrice_exotique" : "Cockatrice's Claw",
-  "item.wahsarutils.dague_dent_de_sabre_classique" : "SaberTooth Dagger",
-  "item.wahsarutils.dague_dent_de_sabre_exotique" : "SaberTooth Dagger",
-
+  "item.wahsarutils.epee_du_debutant": "Beginner Sword",
+  "item.wahsarutils.epee_en_ivoire_classique": "Ivoire Sword",
+  "item.wahsarutils.epee_en_ivoire_exotique": "Ivoire Sword",
+  "item.wahsarutils.griffe_de_la_cockatrice_classique": "Cockatrice's Claw",
+  "item.wahsarutils.griffe_de_la_cockatrice_exotique": "Cockatrice's Claw",
+  "item.wahsarutils.dague_dent_de_sabre_classique": "SaberTooth Dagger",
+  "item.wahsarutils.dague_dent_de_sabre_exotique": "SaberTooth Dagger",
   "item.wahsarutils.vyroxeres_pickaxe": "Vyroxeres Pickaxe",
   "item.wahsarutils.axe_three": "Axe Three",
-
   "item.wahsarutils.bronze_helmet": "Bronze Helmet",
   "item.wahsarutils.bronze_chestplate": "Bronze Chestplate",
   "item.wahsarutils.bronze_leggings": "Bronze Leggings",
   "item.wahsarutils.bronze_boots": "Bronze Boots",
-
   "item.wahsarutils.steeleaf_helmet": "Steeleaf Helmet",
   "item.wahsarutils.steeleaf_chestplate": "Steeleaf Chestplate",
   "item.wahsarutils.steeleaf_leggings": "Steeleaf Leggings",
   "item.wahsarutils.steeleaf_boots": "Steeleaf Boots",
-
   "item.wahsarutils.damascus_steel_helmet": "Damascus Steel Helmet",
   "item.wahsarutils.damascus_steel_chestplate": "Damascus Steel Chestplate",
   "item.wahsarutils.damascus_steel_leggings": "Damascus Steel Leggings",
   "item.wahsarutils.damascus_steel_boots": "Damascus Steel Boots",
-
   "item.wahsarutils.silver_helmet": "Silver Helmet",
   "item.wahsarutils.silver_chestplate": "Silver Chestplate",
   "item.wahsarutils.silver_leggings": "Silver Leggings",
   "item.wahsarutils.silver_boots": "Silver Boots",
-
   "item.wahsarutils.mithril_helmet": "Mithril Helmet",
   "item.wahsarutils.mithril_chestplate": "Mithril Chestplate",
   "item.wahsarutils.mithril_leggings": "Mithril Leggings",
   "item.wahsarutils.mithril_boots": "Mithril Boots",
-
   "item.wahsarutils.orichalcum_helmet": "Orichalcum Helmet",
   "item.wahsarutils.orichalcum_chestplate": "Orichalcum Chestplate",
   "item.wahsarutils.orichalcum_leggings": "Orichalcum Leggings",
   "item.wahsarutils.orichalcum_boots": "Orichalcum Boots",
-
   "item.wahsarutils.ceruclase_helmet": "Ceruclase Helmet",
   "item.wahsarutils.ceruclase_chestplate": "Ceruclase Chestplate",
   "item.wahsarutils.ceruclase_leggings": "Ceruclase Leggings",
   "item.wahsarutils.ceruclase_boots": "Ceruclase Boots",
-
   "item.wahsarutils.vyroxeres_helmet": "Vyroxeres Helmet",
   "item.wahsarutils.vyroxeres_chestplate": "Vyroxeres Chestplate",
   "item.wahsarutils.vyroxeres_leggings": "Vyroxeres Leggings",
   "item.wahsarutils.vyroxeres_boots": "Vyroxeres Boots",
-
   "item.wahsarutils.vulcanite_helmet": "Vulcanite Helmet",
   "item.wahsarutils.vulcanite_chestplate": "Vulcanite Chestplate",
   "item.wahsarutils.vulcanite_leggings": "Vulcanite Leggings",
   "item.wahsarutils.vulcanite_boots": "Vulcanite Boots",
-
   "item.wahsarutils.steel_helmet": "Steel Helmet",
   "item.wahsarutils.steel_chestplate": "Steel Chestplate",
   "item.wahsarutils.steel_leggings": "Steel Leggings",
   "item.wahsarutils.steel_boots": "Steel Boots",
-
   "item.wahsarutils.celenegil_helmet": "Celenegil Helmet",
   "item.wahsarutils.celenegil_chestplate": "Celenegil Chestplate",
   "item.wahsarutils.celenegil_leggings": "Celenegil Leggings",
   "item.wahsarutils.celenegil_boots": "Celenegil Boots",
-
   "item.wahsarutils.arcticarmor_helmet": "Arcticarmor Helmet",
   "item.wahsarutils.arcticarmor_chestplate": "Arcticarmor Chestplate",
   "item.wahsarutils.arcticarmor_leggings": "Arcticarmor Leggings",
   "item.wahsarutils.arcticarmor_boots": "Arcticarmor Boots",
-
   "item.wahsarutils.platinum_helmet": "Platinum Helmet",
   "item.wahsarutils.platinum_chestplate": "Platinum Chestplate",
   "item.wahsarutils.platinum_leggings": "Platinum Leggings",
   "item.wahsarutils.platinum_boots": "Platinum Boots",
-
   "item.wahsarutils.brass_helmet": "Brass Helmet",
   "item.wahsarutils.brass_chestplate": "Brass Chestplate",
   "item.wahsarutils.brass_leggings": "Brass Leggings",
   "item.wahsarutils.brass_boots": "Brass Boots",
-
   "item.wahsarutils.naga_scale_helmet": "Naga Scale Helmet",
   "item.wahsarutils.naga_scale_chestplate": "Naga Scale Chestplate",
   "item.wahsarutils.naga_scale_leggings": "Naga Scale Leggings",
   "item.wahsarutils.naga_scale_boots": "Naga Scale Boots",
-
   "item.wahsarutils.tartarite_helmet": "Tartarite Helmet",
   "item.wahsarutils.tartarite_chestplate": "Tartarite Chestplate",
   "item.wahsarutils.tartarite_leggings": "Tartarite Leggings",
   "item.wahsarutils.tartarite_boots": "Tartarite Boots",
-
   "item.wahsarutils.adamantine_helmet": "Adamantine Helmet",
   "item.wahsarutils.adamantine_chestplate": "Adamantine Chestplate",
   "item.wahsarutils.adamantine_leggings": "Adamantine Leggings",
   "item.wahsarutils.adamantine_boots": "Adamantine Boots",
-
   "item.wahsarutils.shadow_iron_helmet": "Shadow Iron Helmet",
   "item.wahsarutils.shadow_iron_chestplate": "Shadow Iron Chestplate",
   "item.wahsarutils.shadow_iron_leggings": "Shadow Iron Leggings",
   "item.wahsarutils.shadow_iron_boots": "Shadow Iron Boots",
-
   "item.wahsarutils.amordrine_helmet": "Amordrine Helmet",
   "item.wahsarutils.amordrine_chestplate": "Amordrine Chestplate",
   "item.wahsarutils.amordrine_leggings": "Amordrine Leggings",
   "item.wahsarutils.amordrine_boots": "Amordrine Boots",
-
   "item.wahsarutils.desichalkos_helmet": "Desichalkos Helmet",
   "item.wahsarutils.desichalkos_chestplate": "Desichalkos Chestplate",
   "item.wahsarutils.desichalkos_leggings": "Desichalkos Leggings",
   "item.wahsarutils.desichalkos_boots": "Desichalkos Boots",
-
   "item.wahsarutils.electrum_helmet": "Electrum Helmet",
   "item.wahsarutils.electrum_chestplate": "Electrum Chestplate",
   "item.wahsarutils.electrum_leggings": "Electrum Leggings",
   "item.wahsarutils.electrum_boots": "Electrum Boots",
-
   "item.wahsarutils.inolashite_helmet": "Inolashite Helmet",
   "item.wahsarutils.inolashite_chestplate": "Inolashite Chestplate",
   "item.wahsarutils.inolashite_leggings": "Inolashite Leggings",
   "item.wahsarutils.inolashite_boots": "Inolashite Boots",
-
   "item.wahsarutils.copper_helmet": "Copper Helmet",
   "item.wahsarutils.copper_chestplate": "Copper Chestplate",
   "item.wahsarutils.copper_leggings": "Copper Leggings",
   "item.wahsarutils.copper_boots": "Copper Boots",
-
-
   "item.wahsarutils.crystalbleu": "Blue Crystal",
   "item.wahsarutils.crystalnoir": "black Crystal",
   "item.wahsarutils.crystalorange": "Orange Crystal",
@@ -557,8 +524,6 @@
   "item.wahsarutils.jerky_rabbit": "Jerky Rabbit",
   "item.wahsarutils.silt_crab_claw": "Silt Crab Claw",
   "item.wahsarutils.gland": "Gland",
-
-
   "item.wahsarutils.magenta_minor_potion": "Magenta Minor Potion",
   "item.wahsarutils.blue_minor_potion": "Blue Minor Potion",
   "item.wahsarutils.cyan_minor_potion": "Cyan Minor Potion",
@@ -575,7 +540,6 @@
   "item.wahsarutils.red_major_potion": "Red Major Potion",
   "item.wahsarutils.black_major_potion": "Black Major Potion",
   "item.wahsarutils.white_major_potion": "White Major Potion",
-
   "block.wahsarutils.black_mystical_flower": "Black Mystical Flower",
   "block.wahsarutils.blue_mystical_flower": "Blue Mystical Flower",
   "block.wahsarutils.brown_mystical_flower": "Brown Mystical Flower",
@@ -608,24 +572,13 @@
   "block.wahsarutils.red_mushroom": "Red Mushroom",
   "block.wahsarutils.white_mushroom": "White Mushroom",
   "block.wahsarutils.yellow_mushroom": "Yellow Mushroom",
-
-
-
-
   "item.wahsarutils.meat": "Meat",
-
-
-
-
-  "itemGroup.WahsarUtilsItemsTab" : "WahsarUtils Items Tab",
-  "itemGroup.WahsarUtilsBlocksTab" : "WahsarUtils Blocks Tab",
-  "itemGroup.WahsarUtilsSwordsTab" : "WahsarUtils Swords Tab",
-  "itemGroup.WahsarUtilsArmorsTab" : "WahsarUtils Armors Tab",
-  "itemGroup.WahsarUtilsToolsTab" : "WahsarUtils Tools Tab",
-  "itemGroup.WahsarUtilsFoodsTab" : "WahsarUtils Foods Tab",
-  "itemGroup.WahsarUtilsPotionsTab" : "WahsarUtils Potions Tab",
-  "itemGroup.WahsarUtilsFlowerTab" : "WahsarUtils Flower Tab"
-
-
-
+  "itemGroup.WahsarUtilsItemsTab": "WahsarUtils Items Tab",
+  "itemGroup.WahsarUtilsBlocksTab": "WahsarUtils Blocks Tab",
+  "itemGroup.WahsarUtilsSwordsTab": "WahsarUtils Swords Tab",
+  "itemGroup.WahsarUtilsArmorsTab": "WahsarUtils Armors Tab",
+  "itemGroup.WahsarUtilsToolsTab": "WahsarUtils Tools Tab",
+  "itemGroup.WahsarUtilsFoodsTab": "WahsarUtils Foods Tab",
+  "itemGroup.WahsarUtilsPotionsTab": "WahsarUtils Potions Tab",
+  "itemGroup.WahsarUtilsFlowerTab": "WahsarUtils Flower Tab"
 }

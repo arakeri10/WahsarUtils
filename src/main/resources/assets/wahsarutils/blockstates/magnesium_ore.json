@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/magnesium_ore"}
+    "": {
+      "model": "wahsarutils:block/magnesium_ore"
+    }
   }
 }

@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/adamantine_ore"}
+    "": {
+      "model": "wahsarutils:block/adamantine_ore"
+    }
   }
 }

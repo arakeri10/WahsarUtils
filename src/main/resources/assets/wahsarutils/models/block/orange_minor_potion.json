@@ -1,191 +1,876 @@
 {
-	"credit": "Made with Blockbench",
-	"texture_size": [32, 32],
-	"textures": {
-		"0": "wahsarutils:block/orange_minor_potion",
-		"particle": "wahsarutils:block/orange_minor_potion"
-	},
-	"elements": [
-		{
-			"name": "Potion",
-			"from": [6.4, 0.25, 6.4],
-			"to": [9.6, 8, 9.6],
-			"faces": {
-				"north": {"uv": [2, 5, 3.5, 9], "texture": "#0"},
-				"east": {"uv": [3.5, 5, 5, 9], "texture": "#0"},
-				"south": {"uv": [5, 5, 6.5, 9], "texture": "#0"},
-				"west": {"uv": [6, 0, 7.5, 4], "texture": "#0"},
-				"up": {"uv": [9, 1.5, 7.5, 0], "texture": "#0"},
-				"down": {"uv": [9, 1.5, 7.5, 3], "texture": "#0"}
-			}
-		},
-		{
-			"name": "Vase",
-			"from": [6, 0, 6],
-			"to": [10, 10, 10],
-			"faces": {
-				"north": {"uv": [0, 0, 2, 5], "texture": "#0"},
-				"east": {"uv": [2, 0, 4, 5], "texture": "#0"},
-				"south": {"uv": [4, 0, 6, 5], "texture": "#0"},
-				"west": {"uv": [0, 5, 2, 10], "texture": "#0"},
-				"up": {"uv": [8.5, 6, 6.5, 4], "texture": "#0"},
-				"down": {"uv": [8.5, 6, 6.5, 8], "texture": "#0"}
-			}
-		},
-		{
-			"name": "Dessus 1",
-			"from": [7.2, 10, 7.2],
-			"to": [8.8, 11, 8.8],
-			"rotation": {"angle": -45, "axis": "y", "origin": [8, 10.5, 8]},
-			"faces": {
-				"north": {"uv": [9.5, 9, 10.5, 9.5], "texture": "#0"},
-				"east": {"uv": [0, 10, 1, 10.5], "texture": "#0"},
-				"south": {"uv": [10, 0, 11, 0.5], "texture": "#0"},
-				"west": {"uv": [10, 0.5, 11, 1], "texture": "#0"},
-				"up": {"uv": [9.5, 8, 8.5, 7], "texture": "#0"},
-				"down": {"uv": [3, 9, 2, 10], "texture": "#0"}
-			}
-		},
-		{
-			"name": "Dessus 2",
-			"from": [6.5, 11, 6.5],
-			"to": [9.5, 12.75, 9.5],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 10, 6]},
-			"faces": {
-				"north": {"uv": [7.5, 3, 9, 4], "texture": "#0"},
-				"east": {"uv": [8.5, 4, 10, 5], "texture": "#0"},
-				"south": {"uv": [8.5, 5, 10, 6], "texture": "#0"},
-				"west": {"uv": [8.5, 6, 10, 7], "texture": "#0"},
-				"up": {"uv": [8, 9.5, 6.5, 8], "texture": "#0"},
-				"down": {"uv": [9.5, 8, 8, 9.5], "texture": "#0"}
-			}
-		},
-		{
-			"name": "Bouchon",
-			"from": [6.95, 12.75, 6.95],
-			"to": [9.05, 13.75, 9.05],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, 2, 6]},
-			"faces": {
-				"north": {"uv": [1, 10, 2, 10.5], "texture": "#0"},
-				"east": {"uv": [10, 1, 11, 1.5], "texture": "#0"},
-				"south": {"uv": [10, 1.5, 11, 2], "texture": "#0"},
-				"west": {"uv": [2, 10, 3, 10.5], "texture": "#0"},
-				"up": {"uv": [4, 10, 3, 9], "texture": "#0"},
-				"down": {"uv": [10, 3, 9, 4], "texture": "#0"}
-			}
-		},
-		{
-			"name": "Corde G",
-			"from": [10.15, 6, 5.85],
-			"to": [10.15, 7, 10.15],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, -1, 0]},
-			"faces": {
-				"north": {"uv": [0, 0, 0, 0.5], "texture": "#0"},
-				"east": {"uv": [4, 9, 6, 9.5], "texture": "#0"},
-				"south": {"uv": [0, 0, 0, 0.5], "texture": "#0"},
-				"west": {"uv": [4, 9.5, 6, 10], "texture": "#0"},
-				"up": {"uv": [0, 2, 0, 0], "texture": "#0"},
-				"down": {"uv": [0, 0, 0, 2], "texture": "#0"}
-			}
-		},
-		{
-			"name": "Corde D",
-			"from": [5.85, 6, 5.85],
-			"to": [5.85, 7, 10.15],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, -1, 0]},
-			"faces": {
-				"north": {"uv": [0, 0, 0, 0.5], "texture": "#0"},
-				"east": {"uv": [6, 9.5, 8, 10], "texture": "#0"},
-				"south": {"uv": [0, 0, 0, 0.5], "texture": "#0"},
-				"west": {"uv": [9.5, 7, 11.5, 7.5], "texture": "#0"},
-				"up": {"uv": [0, 2, 0, 0], "texture": "#0"},
-				"down": {"uv": [0, 0, 0, 2], "texture": "#0"}
-			}
-		},
-		{
-			"name": "Corde Av",
-			"from": [5.85, 6, 5.85],
-			"to": [10.15, 7, 5.85],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, -1, 0]},
-			"faces": {
-				"north": {"uv": [9.5, 7.5, 11.5, 8], "texture": "#0"},
-				"east": {"uv": [0, 0, 0, 0.5], "texture": "#0"},
-				"south": {"uv": [8, 9.5, 10, 10], "texture": "#0"},
-				"west": {"uv": [0, 0, 0, 0.5], "texture": "#0"},
-				"up": {"uv": [2, 0, 0, 0], "texture": "#0"},
-				"down": {"uv": [2, 0, 0, 0], "texture": "#0"}
-			}
-		},
-		{
-			"name": "Corde Ar",
-			"from": [5.85, 6, 10.15],
-			"to": [10.15, 7, 10.15],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, -1, 0]},
-			"faces": {
-				"north": {"uv": [9.5, 8, 11.5, 8.5], "texture": "#0"},
-				"east": {"uv": [0, 0, 0, 0.5], "texture": "#0"},
-				"south": {"uv": [9.5, 8.5, 11.5, 9], "texture": "#0"},
-				"west": {"uv": [0, 0, 0, 0.5], "texture": "#0"},
-				"up": {"uv": [2, 0, 0, 0], "texture": "#0"},
-				"down": {"uv": [2, 0, 0, 0], "texture": "#0"}
-			}
-		},
-		{
-			"name": "Etiquette",
-			"from": [7.25, 3.6, 5.95],
-			"to": [9.05, 6.5, 5.95],
-			"rotation": {"angle": 22.5, "axis": "z", "origin": [8, 5.75, 5.85]},
-			"faces": {
-				"north": {"uv": [9, 0, 10, 1.5], "texture": "#0"},
-				"east": {"uv": [0, 0, 0, 1.5], "texture": "#0"},
-				"south": {"uv": [9, 1.5, 10, 3], "texture": "#0"},
-				"west": {"uv": [0, 0, 0, 1.5], "texture": "#0"},
-				"up": {"uv": [1, 0, 0, 0], "texture": "#0"},
-				"down": {"uv": [1, 0, 0, 0], "texture": "#0"}
-			}
-		}
-	],
-	"display": {
-		"thirdperson_righthand": {
-			"translation": [0, 1.25, 0],
-			"scale": [0.5, 0.5, 0.5]
-		},
-		"thirdperson_lefthand": {
-			"translation": [0, 1.25, 0],
-			"scale": [0.5, 0.5, 0.5]
-		},
-		"firstperson_righthand": {
-			"translation": [1, 2.75, -0.25]
-		},
-		"firstperson_lefthand": {
-			"translation": [1, 2.75, -0.25]
-		},
-		"ground": {
-			"translation": [0, 3, 0],
-			"scale": [0.85, 0.85, 0.85]
-		},
-		"gui": {
-			"translation": [0, 1.25, 0]
-		},
-		"head": {
-			"rotation": [0, 0, 90],
-			"translation": [-1.75, 8.25, 0]
-		},
-		"fixed": {
-			"translation": [0, 1, 0]
-		}
-	},
-	"groups": [
-		0,
-		1,
-		2,
-		3,
-		4,
-		{
-			"name": "Corde",
-			"origin": [0, 0, 0],
-			"color": 0,
-			"children": [5, 6, 7, 8, 9]
-		}
-	]
+  "credit": "Made with Blockbench",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "0": "wahsarutils:models/item/orange_minor_potion",
+    "particle": "wahsarutils:models/item/orange_minor_potion"
+  },
+  "elements": [
+    {
+      "name": "Potion",
+      "from": [
+        6.4,
+        0.25,
+        6.4
+      ],
+      "to": [
+        9.6,
+        8,
+        9.6
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            5,
+            3.5,
+            9
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            3.5,
+            5,
+            5,
+            9
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            5,
+            5,
+            6.5,
+            9
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            6,
+            0,
+            7.5,
+            4
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            9,
+            1.5,
+            7.5,
+            0
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            9,
+            1.5,
+            7.5,
+            3
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "Vase",
+      "from": [
+        6,
+        0,
+        6
+      ],
+      "to": [
+        10,
+        10,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2,
+            5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            2,
+            0,
+            4,
+            5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            4,
+            0,
+            6,
+            5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0,
+            5,
+            2,
+            10
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            8.5,
+            6,
+            6.5,
+            4
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            8.5,
+            6,
+            6.5,
+            8
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "Dessus 1",
+      "from": [
+        7.2,
+        10,
+        7.2
+      ],
+      "to": [
+        8.8,
+        11,
+        8.8
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "y",
+        "origin": [
+          8,
+          10.5,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9.5,
+            9,
+            10.5,
+            9.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0,
+            10,
+            1,
+            10.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            10,
+            0,
+            11,
+            0.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            10,
+            0.5,
+            11,
+            1
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            9.5,
+            8,
+            8.5,
+            7
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            3,
+            9,
+            2,
+            10
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "Dessus 2",
+      "from": [
+        6.5,
+        11,
+        6.5
+      ],
+      "to": [
+        9.5,
+        12.75,
+        9.5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          10,
+          6
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            3,
+            9,
+            4
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            8.5,
+            4,
+            10,
+            5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            8.5,
+            5,
+            10,
+            6
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            8.5,
+            6,
+            10,
+            7
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            8,
+            9.5,
+            6.5,
+            8
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            9.5,
+            8,
+            8,
+            9.5
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "Bouchon",
+      "from": [
+        6.95,
+        12.75,
+        6.95
+      ],
+      "to": [
+        9.05,
+        13.75,
+        9.05
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          2,
+          6
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            10,
+            2,
+            10.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            10,
+            1,
+            11,
+            1.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            10,
+            1.5,
+            11,
+            2
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            2,
+            10,
+            3,
+            10.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            4,
+            10,
+            3,
+            9
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            10,
+            3,
+            9,
+            4
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "Corde G",
+      "from": [
+        10.15,
+        6,
+        5.85
+      ],
+      "to": [
+        10.15,
+        7,
+        10.15
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            0,
+            0.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            4,
+            9,
+            6,
+            9.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            0,
+            0.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            4,
+            9.5,
+            6,
+            10
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0,
+            2,
+            0,
+            0
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "Corde D",
+      "from": [
+        5.85,
+        6,
+        5.85
+      ],
+      "to": [
+        5.85,
+        7,
+        10.15
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            0,
+            0.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            6,
+            9.5,
+            8,
+            10
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            0,
+            0.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            9.5,
+            7,
+            11.5,
+            7.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0,
+            2,
+            0,
+            0
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "Corde Av",
+      "from": [
+        5.85,
+        6,
+        5.85
+      ],
+      "to": [
+        10.15,
+        7,
+        5.85
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9.5,
+            7.5,
+            11.5,
+            8
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            0,
+            0.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            8,
+            9.5,
+            10,
+            10
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            0,
+            0.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "Corde Ar",
+      "from": [
+        5.85,
+        6,
+        10.15
+      ],
+      "to": [
+        10.15,
+        7,
+        10.15
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9.5,
+            8,
+            11.5,
+            8.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            0,
+            0.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            9.5,
+            8.5,
+            11.5,
+            9
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            0,
+            0.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "Etiquette",
+      "from": [
+        7.25,
+        3.6,
+        5.95
+      ],
+      "to": [
+        9.05,
+        6.5,
+        5.95
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "z",
+        "origin": [
+          8,
+          5.75,
+          5.85
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            0,
+            10,
+            1.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            0,
+            1.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            9,
+            1.5,
+            10,
+            3
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            0,
+            1.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "translation": [
+        0,
+        1.25,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "thirdperson_lefthand": {
+      "translation": [
+        0,
+        1.25,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_righthand": {
+      "translation": [
+        1,
+        2.75,
+        -0.25
+      ]
+    },
+    "firstperson_lefthand": {
+      "translation": [
+        1,
+        2.75,
+        -0.25
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    "gui": {
+      "translation": [
+        0,
+        1.25,
+        0
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "translation": [
+        -1.75,
+        8.25,
+        0
+      ]
+    },
+    "fixed": {
+      "translation": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "groups": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    {
+      "name": "Corde",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "color": 0,
+      "children": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ]
 }

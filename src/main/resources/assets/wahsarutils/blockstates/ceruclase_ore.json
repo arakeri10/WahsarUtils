@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/ceruclase_ore"}
+    "": {
+      "model": "wahsarutils:block/ceruclase_ore"
+    }
   }
 }

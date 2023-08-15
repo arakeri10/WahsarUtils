@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/midasium_ore"}
+    "": {
+      "model": "wahsarutils:block/midasium_ore"
+    }
   }
 }

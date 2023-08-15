@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/saltpeter_ore"}
+    "": {
+      "model": "wahsarutils:block/saltpeter_ore"
+    }
   }
 }

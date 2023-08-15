@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/vyroxeres_ore"}
+    "": {
+      "model": "wahsarutils:block/vyroxeres_ore"
+    }
   }
 }

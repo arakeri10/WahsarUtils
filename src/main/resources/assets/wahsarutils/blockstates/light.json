@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/light"}
+    "": {
+      "model": "wahsarutils:block/light"
+    }
   }
 }

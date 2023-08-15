@@ -1,5 +1,7 @@
 {
   "variants": {
-    "": {"model":  "wahsarutils:block/potash_ore"}
+    "": {
+      "model": "wahsarutils:block/potash_ore"
+    }
   }
 }
