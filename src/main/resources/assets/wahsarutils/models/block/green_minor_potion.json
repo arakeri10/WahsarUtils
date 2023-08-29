@@ -2,8 +2,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "wahsarutils:block/green_minor_potion",
-		"particle": "wahsarutils:block/green_minor_potion"
+		"0": "wahsarutils:models/item/potions/green_minor_potion",
+		"particle": "wahsarutils:models/item/potions/green_minor_potion"
 	},
 	"elements": [
 		{

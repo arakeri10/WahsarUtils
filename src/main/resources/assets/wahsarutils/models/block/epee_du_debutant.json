@@ -2,8 +2,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "wahsarutils:models/item/epee_du_debutant",
-		"particle": "wahsarutils:models/item/epee_du_debutant"
+		"0": "wahsarutils:models/sword/epee_du_debutant",
+		"particle": "wahsarutils:models/sword/epee_du_debutant"
 	},
 	"elements": [
 		{

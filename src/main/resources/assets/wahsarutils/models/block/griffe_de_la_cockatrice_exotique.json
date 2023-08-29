@@ -1,9 +1,9 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "wahsarutils:models/item/griffe_de_la_cockatrice_exotique_layer_0",
-		"1": "wahsarutils:models/item/griffe_de_la_cockatrice_exotique_layer_1",
-		"particle": "wahsarutils:models/item/griffe_de_la_cockatrice_exotique"
+		"0": "wahsarutils:models/sword/griffe_de_la_cockatrice_exotique_layer_0",
+		"1": "wahsarutils:models/sword/griffe_de_la_cockatrice_exotique_layer_1",
+		"particle": "wahsarutils:models/sword/griffe_de_la_cockatrice_exotique"
 	},
 	"elements": [
 		{

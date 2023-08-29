@@ -2,8 +2,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [64, 64],
 	"textures": {
-		"0": "wahsarutils:models/item/dague_dent_de_sabre_classique",
-		"particle": "wahsarutils:models/item/dague_dent_de_sabre_classique"
+		"0": "wahsarutils:models/sword/dague_dent_de_sabre_classique",
+		"particle": "wahsarutils:models/sword/dague_dent_de_sabre_classique"
 	},
 	"elements": [
 		{
@@ -556,6 +556,22 @@
 		"thirdperson_righthand": {
 			"translation": [0, -0.75, 1],
 			"scale": [1.09, 1.09, 1.09]
+		},
+		"firstperson_righthand": {
+			"translation": [0, 0.75, 2.25]
+		},
+		"firstperson_lefthand": {
+			"translation": [0, 0.75, 2.25]
+		},
+		"gui": {
+			"rotation": [90, 45, -90],
+			"translation": [-3, -2.25, 0],
+			"scale": [1.2, 1.2, 1.2]
+		},
+		"fixed": {
+			"rotation": [0, 90, 0],
+			"translation": [0, -3.25, 0],
+			"scale": [1.09, 1.09, 1.09]
 		}
 	},
 	"groups": [
@@ -563,28 +579,33 @@
 			"name": "Dague",
 			"origin": [8, 8, 8],
 			"color": 0,
+			"nbt": "{}",
 			"children": [
 				{
 					"name": "Manche",
 					"origin": [8, 8, 8],
 					"color": 0,
+					"nbt": "{}",
 					"children": [0]
 				},
 				{
 					"name": "Garde",
 					"origin": [8, 8, 8],
 					"color": 0,
+					"nbt": "{}",
 					"children": [
 						{
 							"name": "Garde Haute",
 							"origin": [8, 8, 8],
 							"color": 0,
+							"nbt": "{}",
 							"children": [1, 2, 3, 4, 5, 6, 7]
 						},
 						{
 							"name": "Garde Basse",
 							"origin": [8, 8, 8],
 							"color": 0,
+							"nbt": "{}",
 							"children": [8, 9, 10, 11, 12]
 						}
 					]
@@ -593,6 +614,7 @@
 					"name": "Lame",
 					"origin": [8, 8, 8],
 					"color": 0,
+					"nbt": "{}",
 					"children": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
 				}
 			]
