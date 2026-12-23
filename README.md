@@ -25,4 +25,4 @@ The mod ends up in `build/libs/`. It has to be installed on both the server and 
 
 ## License
 
-All rights reserved, see [LICENSE](LICENSE).
+The code is under the [MIT license](LICENSE). The license does not cover the textures and models, which may belong to their own authors.
